@@ -11,8 +11,8 @@
   DTS:LocaleID="11274"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="76"
-  DTS:VersionGUID="{9066132E-3A91-48B1-B129-F05EC0B3E1D3}">
+  DTS:VersionBuild="90"
+  DTS:VersionGUID="{B33452E9-7CA4-4542-B05D-327751FF00DE}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -27,7 +27,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACb0HcZHw2EiQOsVgSHPS1W2OYcT0TujFcbqUyICta/JwAAAAAOgAAAAAIAACAAAAApzbcyF5EUeOO3yTihGMjgH3snY3wDnmf+agmnirpgQSAAAABZG2/YNV9//04oA1SybvAlyhxSB6TmUEhD2Ig5nOIlY0AAAADyrnnXCIp+bxVqYkV6cNPBxSlVdc7OgC9a37z2fGSdjtzUWBZRi/67O7RA4XX4V5zrQ0dUiJ+FRxXEq7y+8+wY</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADWyLgLa/pSlTXpOvSluo9Br9S0OMx6aSRb/fY672LcPAAAAAAOgAAAAAIAACAAAAAFuU+4Tt1ZYOy0a2Te3f73uKLVChvqJDaT+3gwVTlgryAAAACJ/Lf2Prf9OVDbuXIHf7z679g2okMyg7MC6HJtiV75V0AAAADMIJsNtmlpT+72fuU5Nqc3yeWGVLcKyUwQDzpbqYlFoAl0LfaRQncx9fVVhddZ2pUSDh/Qapp3fm5eHeJ9mAzb</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -267,7 +267,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADvgsJwv5Kmy6Z4qFebB0w1gDoOo0mn0CbMXzvoL8sT9wAAAAAOgAAAAAIAACAAAABVOSLRz2jLG4/Xpb8cxK/EV9eNqnB12JmvITQnTKMV3iAAAACGTkAhrdPA12x6j6YQf4xLrsydKKgz6+E7oWLWqcm2i0AAAACICe/ke0N9qAbL3S/jHQXdXFEn3RAKVENYC9X2BQDmaZVAAdpAuT0rp4FZXfI/4B1FDAITNGvBKk178eC3pGc+</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAC6r4Hg32CBECZ3bWmT2WjPfRFLLm3n8iVHvqK9Gf1nVAAAAAAOgAAAAAIAACAAAAADfgrRXsmLFUHoYXbfnKwMsnJ+cR8TL4IYCspPwrTR0CAAAAB1dHRa2C2peHPxF+xPR8GWqCtUACp/DnSfLcwd7VlWoUAAAACPXDTEOjhkly2oA5lgv+NYZ1cdbotdnlgqeedn/wrGjsGBPGiwWRMeq3xLRFW2tBpo0gqorD3h66Df9vGl3KUs</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -282,7 +282,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACdl+Gc1Ur14ieBqk2gziAsVr1ufwF+I+VpKkDxpfL3pAAAAAAOgAAAAAIAACAAAAD1VN2m7s7lIGiyfsj+CeGOHVct1jvxjuR9mlXKbVJ6dyAAAADvGQgskT29WcvNJ/1+GZKtnECt3jzREq7BgcswRXYtV0AAAACa0xvhyyW/p8cmUnbhtKtzVGeEpc/aWNlsUaw3eWxgt07m1OFmujoZFh+1Qxloa0vYfG/xI7Nlcs1MP+t1Sc6K</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABMuipkWtESjmjqW3uKPanXSQkTCDener7oLdUli/YQCwAAAAAOgAAAAAIAACAAAAAoXk/oh5XMe39NThNQD0VuEArEe4blzXWooWE2p8ThcyAAAAAHBlJ0DG5Zy+16LS05gMhQNNCuhfYZ+50VlW9BbQ1S1UAAAAAgzUtMohB77Z2hHamKm/jg7h7ppmOduaH1gEwdR92lxNEl7QkNwW7hA1UO1tp6AcWJy24LtDw6APT44Je88SUx</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -297,7 +297,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAsZAiwIZs78bDeNugNmfIOhYySk3aQtKOindnQm3bJhwAAAAAOgAAAAAIAACAAAABqTifFiah6yGQbOac1vSw1PRNCbZNRHwZbPFbJYDv9YCAAAAC4vsc07P19PaIPFohM6YD6Bt9nkZT4R602FmPGHuX/K0AAAAD9V9OwEDQQ0unrOKEDxcgY8IY/lT3lZqSZRZP5X5m9HKzyshhSY9pmAi9shHad5hA00HZHtP/0MpGKMVXYeojd</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAeCmqH/N5P6mc69HvKB99NXL5gwHS5j/h9ilUvzfI89QAAAAAOgAAAAAIAACAAAABsz8ykcQ55KGk3kNuoIimfgN39VrGs0mYmEpro+KpTUiAAAAC5+hwd2HPeYzya+3+UTKrviJEk1D2JtXnipt2ff/i41EAAAAB71MKdMgZOmKqj2n3lERpnt3EB+e6uJDAesi5kpOvuPWFraG3gIs2wISiPipr63g6+TZqAu9h02geObTuoaMwm</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -312,7 +312,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACpyIXLflBY6j4g2BEnwRCzLL+MdGQ8JwHM9MYHsiQVxwAAAAAOgAAAAAIAACAAAABl9a5Z7IYsqpBS8E+DWFjKV/jMHc/hDqi4USJyG7UFCiAAAAC6CtDj1kGzm93cKz6HG1lzvdJXxzZfJQqez+Mzn0anyUAAAACVSiKvthrg0efpoFa0u2Otk9+7zTsLhjIv2BaXMh3OpeARYHXydfh7JFwHW6WIUNAuUWEtuwYQKrthxe14w9Yv</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACH9Y/dzWHC5K5rMJ5KlQuPl/TvN1gzdIj9HD/luxNMAQAAAAAOgAAAAAIAACAAAAA1u+qZA4syqIFhvKwqlHnwikbqnljBYoqdiCB9nsCZbiAAAACFB1+zgc4iMpsjPxPlBa6UcZPKp3QQCMqOpdjE03fwLEAAAAC09j1TnPPl0LJy+fCuwLANCHyPpzd/7LKih5QquT5KKIjhWqKICRK6GDOkX9RUux5WCTVRvpB8IxvbsaiO+qsj</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -2814,7 +2814,74 @@ FROM product p</property>
               SQLTask:SqlStatementSource="WITH Fechas ([date]) AS (&#xA;    SELECT CAST('1900-01-01' AS DATE)&#xA;    UNION ALL&#xA;    SELECT DATEADD(DAY, 1, [date])&#xA;    FROM Fechas&#xA;    WHERE [date] &lt; '2099-12-31'&#xA;)&#xA;INSERT INTO dTime (&#xA;    [date],&#xA;    holiday,&#xA;    [day],&#xA;    [month],&#xA;    [year],&#xA;    name_day,&#xA;    name_month,&#xA;    day_week,&#xA;    day_month,&#xA;    week_year,&#xA;    quarter,&#xA;    semester,&#xA;    fortnight&#xA;)&#xA;SELECT&#xA;    f.[date],&#xA;    CAST(CASE WHEN ho.date IS NOT NULL THEN 1 ELSE 0 END AS BIT) AS holiday,&#xA;    CAST(DAY(f.[date]) AS TINYINT) AS [day],&#xA;    CAST(MONTH(f.[date]) AS TINYINT) AS [month],&#xA;    CAST(YEAR(f.[date]) AS SMALLINT) AS [year],&#xA;    CAST(DATENAME(WEEKDAY, f.[date]) AS VARCHAR(255)) AS name_day,&#xA;    CAST(DATENAME(MONTH, f.[date]) AS VARCHAR(255)) AS name_month,&#xA;    DATEPART(WEEKDAY, f.[date]) AS day_week,&#xA;    DAY(f.[date]) AS day_month,&#xA;    DATEPART(WEEK, f.[date]) AS week_year,&#xA;    DATEPART(QUARTER, f.[date]) AS quarter,&#xA;    (DATEPART(QUARTER, f.[date]) + 1) / 2 AS semester,&#xA;    CASE WHEN DAY(f.[date]) &lt;= 15 THEN 1 ELSE 2 END AS fortnight&#xA;FROM Fechas f&#xA;LEFT JOIN TP_BBDD2_2026_STAGING.dbo.holiday ho&#xA;    ON DAY(f.date) = DAY(ho.date)&#xA;    AND MONTH(f.date) = MONTH(ho.date)&#xA;OPTION (MAXRECURSION 0);" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
           </DTS:ObjectData>
         </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\AREA DW\Truncar tablas"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Tarea Ejecutar SQL"
+          DTS:DTSID="{94C8F814-612A-4B3C-92A8-05B844C3C328}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncar tablas"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{8C77EE39-6EC3-4816-BAC3-32554B40129A}"
+              SQLTask:SqlStatementSource="TRUNCATE TABLE dTime;&#xA;TRUNCATE TABLE dProduct;&#xA;TRUNCATE TABLE dAgeRange;&#xA;TRUNCATE TABLE dEmployee;&#xA;TRUNCATE TABLE dDiscount;&#xA;TRUNCATE TABLE dCustomer;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
       </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción]"
+          DTS:CreationName=""
+          DTS:DTSID="{0625A79B-C0AD-4A52-8915-91A4D71898FA}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción"
+          DTS:To="Package\AREA DW\Carga dEmployee" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{6A1EEDD3-C704-4563-941E-EF23627E2A27}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 1"
+          DTS:To="Package\AREA DW\Carga dProduct" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción 2]"
+          DTS:CreationName=""
+          DTS:DTSID="{195FF72A-8168-4296-B27F-40E9F1B74986}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 2"
+          DTS:To="Package\AREA DW\Carga dDiscount" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción 3]"
+          DTS:CreationName=""
+          DTS:DTSID="{210BEC98-32A0-426C-8540-405D30465225}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 3"
+          DTS:To="Package\AREA DW\Carga dAgeRange" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción 4]"
+          DTS:CreationName=""
+          DTS:DTSID="{256C2203-BE57-4EA8-A04D-B4418029B7F3}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 4"
+          DTS:To="Package\AREA DW\Carga dTime" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\AREA DW.PrecedenceConstraints[Restricción 5]"
+          DTS:CreationName=""
+          DTS:DTSID="{013C87D1-1E7F-4C8A-8518-A9F9D48A94FB}"
+          DTS:From="Package\AREA DW\Truncar tablas"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Restricción 5"
+          DTS:To="Package\AREA DW\Carga dCustomer" />
+      </DTS:PrecedenceConstraints>
     </DTS:Executable>
     <DTS:Executable
       DTS:refId="Package\AREA STAGING"
@@ -6990,7 +7057,7 @@ FROM            prices</property>
           DTS:LocaleID="-1"
           DTS:ObjectName="Truncar tablas"
           DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
-          DTS:ThreadHint="2">
+          DTS:ThreadHint="0">
           <DTS:Variables />
           <DTS:ObjectData>
             <SQLTask:SqlTaskData
@@ -7011,6 +7078,370 @@ FROM            prices</property>
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\Carga fStock"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{48148102-26C6-4D41-B483-37EAFF05CEEB}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Carga fStock"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Carga fStock\Carga stock"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="Carga stock"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[fStock]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Carga fStock\Carga stock.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_DW]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_DW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].Columns[id_product]"
+                      cachedDataType="i4"
+                      cachedName="id_product"
+                      externalMetadataColumnId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[id_product]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_product]" />
+                    <inputColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].Columns[id_time]"
+                      cachedDataType="i4"
+                      cachedName="id_time"
+                      externalMetadataColumnId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[id_time]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_time]" />
+                    <inputColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].Columns[variation]"
+                      cachedDataType="i4"
+                      cachedName="variation"
+                      externalMetadataColumnId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[variation]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[variation]" />
+                    <inputColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].Columns[stock]"
+                      cachedDataType="i4"
+                      cachedName="stock"
+                      externalMetadataColumnId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[stock]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[stock]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[id_stock]"
+                      dataType="i4"
+                      name="id_stock" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[id_product]"
+                      dataType="i4"
+                      name="id_product" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[id_time]"
+                      dataType="i4"
+                      name="id_time" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[variation]"
+                      dataType="i4"
+                      name="variation" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input].ExternalColumns[stock]"
+                      dataType="i4"
+                      name="stock" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Carga fStock\Carga stock.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Carga fStock\Carga stock.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\Carga stock.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Carga fStock\Carga stock.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\Carga stock.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Carga fStock\stock"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Consume datos de SQL Server, OLE DB, ODBC u Oracle mediante el correspondiente proveedor de datos de .NET Framework. Se usa una instrucción Transact-SQL para definir el conjunto de resultados. Por ejemplo, se extraen datos de SQL Server con el proveedor de datos de .NET Framework para SQL Server.;Microsoft Corporation; Microsoft SQL Server; © Microsoft Corporation; Todos los derechos reservados; http://www.microsoft.com/sql/support;4"
+              description="Consume datos de SQL Server, OLE DB, ODBC u Oracle mediante el correspondiente proveedor de datos de .NET Framework. Se usa una instrucción Transact-SQL para definir el conjunto de resultados. Por ejemplo, se extraen datos de SQL Server con el proveedor de datos de .NET Framework para SQL Server."
+              name="stock"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Especifica la instrucción SQL utilizada por el componente para extraer datos."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">WITH StockDiario AS (
+    SELECT
+        LTRIM(RTRIM(cod_product)) AS cod_product,
+        CAST(
+            TRY_PARSE(
+                REPLACE(REPLACE(LTRIM(RTRIM([date])), 'a.m.', 'AM'), 'p.m.', 'PM')
+                AS DATETIME USING 'en-US'
+            ) AS DATE
+        ) AS [date],
+        SUM(CAST(LTRIM(RTRIM(variation)) AS INT)) AS daily_variation
+    FROM dbo.stock
+    GROUP BY
+        LTRIM(RTRIM(cod_product)),
+        CAST(
+            TRY_PARSE(
+                REPLACE(REPLACE(LTRIM(RTRIM([date])), 'a.m.', 'AM'), 'p.m.', 'PM')
+                AS DATETIME USING 'en-US'
+            ) AS DATE
+        )
+),
+StockAcumulado AS (
+    SELECT
+        cod_product,
+        [date],
+        daily_variation,
+        SUM(daily_variation) OVER (
+            PARTITION BY cod_product
+            ORDER BY [date]
+            ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+        ) AS stock
+    FROM StockDiario
+    WHERE [date] IS NOT NULL
+)
+SELECT
+    p.id_product,
+    t.id_time,
+    s.daily_variation AS variation,
+    s.stock
+FROM StockAcumulado s
+INNER JOIN TP_BBDD2_2026_DW.dbo.dProduct p
+    ON s.cod_product = p.cod_product
+INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
+    ON s.[date] = t.[date];</property>
+                <property
+                  dataType="System.Int32"
+                  description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
+                  name="CommandTimeout">30</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indica si se debe permitir que columnas externas que no sean de cadenas se conviertan implícitamente en cadenas en las columnas de salida."
+                  name="AllowImplicitStringConversion">true</property>
+                <property
+                  dataType="System.String"
+                  description="Nombre de la tabla de la base de datos de origen."
+                  expressionType="Notify"
+                  name="TableOrViewName"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">[dbo].[stock]</property>
+                <property
+                  dataType="System.Int32"
+                  description="Especificar el modo de recuperar información de columnas externas"
+                  name="AccessMode"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Carga fStock\stock.Connections[IDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING1]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING1]"
+                  description="Administrador de conexiones administrado"
+                  name="IDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET]"
+                  name="Salida de origen de ADO NET">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_product]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[id_product]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_product]"
+                      name="id_product"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_time]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[id_time]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[id_time]"
+                      name="id_time"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[variation]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[variation]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[variation]"
+                      name="variation"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[stock]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversión"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[stock]"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].Columns[stock]"
+                      name="stock"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[id_product]"
+                      dataType="i4"
+                      name="id_product" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[id_time]"
+                      dataType="i4"
+                      name="id_time" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[variation]"
+                      dataType="i4"
+                      name="variation" />
+                    <externalMetadataColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET].ExternalColumns[stock]"
+                      dataType="i4"
+                      name="stock" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET]"
+                  isErrorOut="true"
+                  name="Salida de error de origen de ADO NET">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[id_product]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[id_product]"
+                      name="id_product" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[id_time]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[id_time]"
+                      name="id_time" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[variation]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[variation]"
+                      name="variation" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[stock]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[stock]"
+                      name="stock" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Carga fStock\stock.Outputs[Salida de error de origen de ADO NET].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Carga fStock.Paths[Salida de origen de ADO NET]"
+              endId="Package\Carga fStock\Carga stock.Inputs[OLE DB Destination Input]"
+              name="Salida de origen de ADO NET"
+              startId="Package\Carga fStock\stock.Outputs[Salida de origen de ADO NET]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\Crea tabla dtime"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
       DTS:Description="Tarea Ejecutar SQL"
@@ -7019,7 +7450,7 @@ FROM            prices</property>
       DTS:LocaleID="-1"
       DTS:ObjectName="Crea tabla dtime"
       DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
-      DTS:ThreadHint="4">
+      DTS:ThreadHint="2">
       <DTS:Variables />
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
@@ -7045,6 +7476,16 @@ FROM            prices</property>
       </DTS:ObjectData>
     </DTS:Executable>
   </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Restricción]"
+      DTS:CreationName=""
+      DTS:DTSID="{549BF664-30E8-45B1-80A0-9CC81FB99767}"
+      DTS:From="Package\AREA STAGING"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Restricción"
+      DTS:To="Package\AREA DW" />
+  </DTS:PrecedenceConstraints>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
 <!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
@@ -7056,38 +7497,222 @@ FROM            prices</property>
     design-time-name="Package">
     <LayoutInfo>
       <GraphLayout
-        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
-        <NodeLayout
-          Size="167,42"
-          Id="Package\AREA DW\Carga dEmployee"
-          TopLeft="7.5,81.5" />
-        <NodeLayout
-          Size="143,42"
-          Id="Package\AREA DW\Carga dTime"
-          TopLeft="10.5,8.5" />
-        <NodeLayout
-          Size="166,42"
-          Id="Package\AREA DW\Carga dCustomer"
-          TopLeft="201,8" />
-        <NodeLayout
-          Size="161,42"
-          Id="Package\AREA DW\Carga dDiscount"
-          TopLeft="214,82" />
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
           Size="170,42"
           Id="Package\AREA DW\Carga dAgeRange"
-          TopLeft="10.5,151.5" />
+          TopLeft="8.5,121.5" />
+        <NodeLayout
+          Size="166,42"
+          Id="Package\AREA DW\Carga dCustomer"
+          TopLeft="293,5" />
+        <NodeLayout
+          Size="161,42"
+          Id="Package\AREA DW\Carga dDiscount"
+          TopLeft="303,119" />
+        <NodeLayout
+          Size="167,42"
+          Id="Package\AREA DW\Carga dEmployee"
+          TopLeft="47.5,238.5" />
         <NodeLayout
           Size="156,42"
           Id="Package\AREA DW\Carga dProduct"
-          TopLeft="15,248" />
+          TopLeft="235,219" />
+        <NodeLayout
+          Size="143,42"
+          Id="Package\AREA DW\Carga dTime"
+          TopLeft="2.5,4.5" />
+        <NodeLayout
+          Size="149,42"
+          Id="Package\AREA DW\Truncar tablas"
+          TopLeft="151.278260869565,65.5" />
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción]"
+          TopLeft="202.278260869565,107.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-71.2782608695652,131"
+              Start="0,0"
+              End="-71.2782608695652,123.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,49.2350597609562" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,49.2350597609562"
+                    Point2="0,53.2350597609562"
+                    Point3="-4,53.2350597609562" />
+                  <mssgle:LineSegment
+                    End="-67.2782608695652,53.2350597609562" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-67.2782608695652,53.2350597609562"
+                    Point2="-71.2782608695652,53.2350597609562"
+                    Point3="-71.2782608695652,57.2350597609562" />
+                  <mssgle:LineSegment
+                    End="-71.2782608695652,123.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción 1]"
+          TopLeft="249.278260869565,107.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="63.7217391304348,111.5"
+              Start="0,0"
+              End="63.7217391304348,104">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,41.3107569721116" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,41.3107569721116"
+                    Point2="0,45.3107569721116"
+                    Point3="4,45.3107569721116" />
+                  <mssgle:LineSegment
+                    End="59.7217391304348,45.3107569721116" />
+                  <mssgle:CubicBezierSegment
+                    Point1="59.7217391304348,45.3107569721116"
+                    Point2="63.7217391304348,45.3107569721116"
+                    Point3="63.7217391304348,49.3107569721116" />
+                  <mssgle:LineSegment
+                    End="63.7217391304348,104" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción 2]"
+          TopLeft="300.278260869565,86.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="83.2217391304348,32.5"
+              Start="0,0"
+              End="83.2217391304348,25">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="79.2217391304348,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="79.2217391304348,0"
+                    Point2="83.2217391304348,0"
+                    Point3="83.2217391304348,4" />
+                  <mssgle:LineSegment
+                    End="83.2217391304348,25" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción 3]"
+          TopLeft="151.278260869565,92.1666666666667">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-57.7782608695652,29.3333333333333"
+              Start="0,0"
+              End="-57.7782608695652,21.8333333333333">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-53.7782608695652,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-53.7782608695652,0"
+                    Point2="-57.7782608695652,0"
+                    Point3="-57.7782608695652,4" />
+                  <mssgle:LineSegment
+                    End="-57.7782608695652,21.8333333333333" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción 4]"
+          TopLeft="151.278260869565,80.8333333333333">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-77.2782608695652,-34.3333333333333"
+              Start="0,0"
+              End="-77.2782608695652,-26.8333333333333">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-73.2782608695652,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-73.2782608695652,0"
+                    Point2="-77.2782608695652,0"
+                    Point3="-77.2782608695652,-4" />
+                  <mssgle:LineSegment
+                    End="-77.2782608695652,-26.8333333333333" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW.PrecedenceConstraints[Restricción 5]"
+          TopLeft="225.778260869565,65.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="67.2217391304348,-39.5"
+              Start="0,0"
+              End="59.7217391304348,-39.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,-35.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,-35.5"
+                    Point2="0,-39.5"
+                    Point3="4,-39.5" />
+                  <mssgle:LineSegment
+                    End="59.7217391304348,-39.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="426,351"
-          Size="426,394"
+          PanelSize="467,385"
+          Size="467,428"
           Id="Package\AREA DW"
-          TopLeft="314.5,20.5" />
+          TopLeft="317.5,42" />
         <NodeLayout
           Size="116,42"
           Id="Package\AREA STAGING\Staging"
@@ -7124,18 +7749,305 @@ FROM            prices</property>
           PanelSize="291,293"
           Size="291,336"
           Id="Package\AREA STAGING"
-          TopLeft="12,63" />
+          TopLeft="0,49.5" />
         <NodeLayout
           Size="160,42"
           Id="Package\Crea tabla dtime"
-          TopLeft="722,69" />
+          TopLeft="23,474.5" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción]"
+          TopLeft="291,217.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="26.5,38.5"
+              Start="0,0"
+              End="19,38.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="9.25,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="9.25,0"
+                    Point2="13.25,0"
+                    Point3="13.25,4" />
+                  <mssgle:LineSegment
+                    End="13.25,34.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="13.25,34.5"
+                    Point2="13.25,38.5"
+                    Point3="17.25,38.5" />
+                  <mssgle:LineSegment
+                    End="19,38.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <NodeLayout
           Size="170,42"
           Id="Package\truncar tabla dtime"
-          TopLeft="721.5,132.5" />
+          TopLeft="134.5,504" />
+        <NodeLayout
+          Size="142,42"
+          Id="Package\Carga fStock"
+          TopLeft="148,403" />
       </GraphLayout>
     </LayoutInfo>
   </Package>
+  <TaskHost
+    design-time-name="Package\AREA DW\Carga dCustomer">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="134,42"
+          Id="Package\AREA DW\Carga dCustomer\customer_r"
+          TopLeft="137,9" />
+        <NodeLayout
+          Size="199,42"
+          Id="Package\AREA DW\Carga dCustomer\customer_r_type column"
+          TopLeft="108,92" />
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dCustomer.Paths[Salida de origen de ADO NET]"
+          TopLeft="205.75,51">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,41"
+              Start="0,0"
+              End="0,33.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="138,42"
+          Id="Package\AREA DW\Carga dCustomer\customer_w"
+          TopLeft="371.5,11.5" />
+        <NodeLayout
+          Size="204,42"
+          Id="Package\AREA DW\Carga dCustomer\customer_w_type column"
+          TopLeft="337.5,92.5" />
+        <NodeLayout
+          Size="123,42"
+          Id="Package\AREA DW\Carga dCustomer\Union All"
+          TopLeft="262.5,192.5" />
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dCustomer.Paths[Derived Column Output]"
+          TopLeft="207.5,134">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="97.3333333333333,58.5"
+              Start="0,0"
+              End="97.3333333333333,51">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,30.6492776886035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,30.6492776886035"
+                    Point2="0,34.6492776886035"
+                    Point3="4,34.6492776886035" />
+                  <mssgle:LineSegment
+                    End="93.3333333333333,34.6492776886035" />
+                  <mssgle:CubicBezierSegment
+                    Point1="93.3333333333333,34.6492776886035"
+                    Point2="97.3333333333333,34.6492776886035"
+                    Point3="97.3333333333333,38.6492776886035" />
+                  <mssgle:LineSegment
+                    End="97.3333333333333,51" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dCustomer.Paths[Derived Column Output1]"
+          TopLeft="439.5,134.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-96.3333333333334,58"
+              Start="0,0"
+              End="-96.3333333333334,50.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,30.3531300160514" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,30.3531300160514"
+                    Point2="0,34.3531300160514"
+                    Point3="-4,34.3531300160514" />
+                  <mssgle:LineSegment
+                    End="-92.3333333333334,34.3531300160514" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-92.3333333333334,34.3531300160514"
+                    Point2="-96.3333333333334,34.3531300160514"
+                    Point3="-96.3333333333334,38.3531300160514" />
+                  <mssgle:LineSegment
+                    End="-96.3333333333334,50.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="163,42"
+          Id="Package\AREA DW\Carga dCustomer\carga dCustomer"
+          TopLeft="235,269" />
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dCustomer.Paths[Union All Output 1]"
+          TopLeft="320.25,234.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,34.5"
+              Start="0,0"
+              End="0,27">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dCustomer.Paths[Salida de origen de ADO NET1]"
+          TopLeft="440,53.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,39"
+              Start="0,0"
+              End="0,31.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dCustomer\customer_r">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dCustomer\customer_w">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dCustomer\carga dCustomer">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\AREA DW\Carga dDiscount">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="120,42"
+          Id="Package\AREA DW\Carga dDiscount\discount"
+          TopLeft="193,59" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\AREA DW\Carga dDiscount\OLE DB Destination"
+          TopLeft="159,201" />
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dDiscount.Paths[Salida de origen de ADO NET]"
+          TopLeft="250.25,101">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,100"
+              Start="0,0"
+              End="0,92.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,92.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dDiscount\discount">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dDiscount\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
   <TaskHost
     design-time-name="Package\AREA DW\Carga dEmployee">
     <LayoutInfo>
@@ -7184,6 +8096,65 @@ FROM            prices</property>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
     design-time-name="Package\AREA DW\Carga dEmployee\Origen de ADO NET">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\AREA DW\Carga dProduct">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="116,42"
+          Id="Package\AREA DW\Carga dProduct\product"
+          TopLeft="282,29" />
+        <NodeLayout
+          Size="123,42"
+          Id="Package\AREA DW\Carga dProduct\dProduct"
+          TopLeft="276,140" />
+        <EdgeLayout
+          Id="Package\AREA DW\Carga dProduct.Paths[Salida de origen de ADO NET]"
+          TopLeft="338.75,71">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,69"
+              Start="0,0"
+              End="0,61.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,61.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dProduct\dProduct">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA DW\Carga dProduct\product">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -7829,160 +8800,44 @@ FROM            prices</property>
     </Properties>
   </PipelineComponentMetadata>
   <TaskHost
-    design-time-name="Package\AREA DW\Carga dCustomer">
+    design-time-name="Package\Carga fStock">
     <LayoutInfo>
       <GraphLayout
-        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="134,42"
-          Id="Package\AREA DW\Carga dCustomer\customer_r"
-          TopLeft="137,9" />
-        <NodeLayout
-          Size="199,42"
-          Id="Package\AREA DW\Carga dCustomer\customer_r_type column"
-          TopLeft="108,92" />
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dCustomer.Paths[Salida de origen de ADO NET]"
-          TopLeft="205.75,51">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,41"
-              Start="0,0"
-              End="0,33.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,33.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="105,42"
+          Id="Package\Carga fStock\stock"
+          TopLeft="207,36" />
         <NodeLayout
           Size="138,42"
-          Id="Package\AREA DW\Carga dCustomer\customer_w"
-          TopLeft="371.5,11.5" />
-        <NodeLayout
-          Size="204,42"
-          Id="Package\AREA DW\Carga dCustomer\customer_w_type column"
-          TopLeft="337.5,92.5" />
-        <NodeLayout
-          Size="123,42"
-          Id="Package\AREA DW\Carga dCustomer\Union All"
-          TopLeft="262.5,192.5" />
+          Id="Package\Carga fStock\Carga stock"
+          TopLeft="205,174" />
         <EdgeLayout
-          Id="Package\AREA DW\Carga dCustomer.Paths[Derived Column Output]"
-          TopLeft="207.5,134">
+          Id="Package\Carga fStock.Paths[Salida de origen de ADO NET]"
+          TopLeft="259.5,78">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="97.3333333333333,58.5"
+              EndConnector="14.5,96"
               Start="0,0"
-              End="97.3333333333333,51">
+              End="14.5,88.5">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,30.6492776886035" />
+                    End="0,44" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,30.6492776886035"
-                    Point2="0,34.6492776886035"
-                    Point3="4,34.6492776886035" />
+                    Point1="0,44"
+                    Point2="0,48"
+                    Point3="4,48" />
                   <mssgle:LineSegment
-                    End="93.3333333333333,34.6492776886035" />
+                    End="10.5,48" />
                   <mssgle:CubicBezierSegment
-                    Point1="93.3333333333333,34.6492776886035"
-                    Point2="97.3333333333333,34.6492776886035"
-                    Point3="97.3333333333333,38.6492776886035" />
+                    Point1="10.5,48"
+                    Point2="14.5,48"
+                    Point3="14.5,52" />
                   <mssgle:LineSegment
-                    End="97.3333333333333,51" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dCustomer.Paths[Derived Column Output1]"
-          TopLeft="439.5,134.5">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-96.3333333333334,58"
-              Start="0,0"
-              End="-96.3333333333334,50.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,30.3531300160514" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,30.3531300160514"
-                    Point2="0,34.3531300160514"
-                    Point3="-4,34.3531300160514" />
-                  <mssgle:LineSegment
-                    End="-92.3333333333334,34.3531300160514" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-92.3333333333334,34.3531300160514"
-                    Point2="-96.3333333333334,34.3531300160514"
-                    Point3="-96.3333333333334,38.3531300160514" />
-                  <mssgle:LineSegment
-                    End="-96.3333333333334,50.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="163,42"
-          Id="Package\AREA DW\Carga dCustomer\carga dCustomer"
-          TopLeft="235,269" />
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dCustomer.Paths[Union All Output 1]"
-          TopLeft="320.25,234.5">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,34.5"
-              Start="0,0"
-              End="0,27">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,27" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dCustomer.Paths[Salida de origen de ADO NET1]"
-          TopLeft="440,53.5">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,39"
-              Start="0,0"
-              End="0,31.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,31.5" />
+                    End="14.5,88.5" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -7995,7 +8850,7 @@ FROM            prices</property>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dCustomer\customer_r">
+    design-time-name="Package\Carga fStock\stock">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -8003,128 +8858,7 @@ FROM            prices</property>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dCustomer\customer_w">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dCustomer\carga dCustomer">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <TaskHost
-    design-time-name="Package\AREA DW\Carga dDiscount">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
-        <NodeLayout
-          Size="120,42"
-          Id="Package\AREA DW\Carga dDiscount\discount"
-          TopLeft="193,59" />
-        <NodeLayout
-          Size="177,42"
-          Id="Package\AREA DW\Carga dDiscount\OLE DB Destination"
-          TopLeft="159,201" />
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dDiscount.Paths[Salida de origen de ADO NET]"
-          TopLeft="250.25,101">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,100"
-              Start="0,0"
-              End="0,92.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,92.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-      </GraphLayout>
-    </LayoutInfo>
-  </TaskHost>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dDiscount\discount">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dDiscount\OLE DB Destination">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <TaskHost
-    design-time-name="Package\AREA DW\Carga dProduct">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
-        <NodeLayout
-          Size="116,42"
-          Id="Package\AREA DW\Carga dProduct\product"
-          TopLeft="282,29" />
-        <NodeLayout
-          Size="123,42"
-          Id="Package\AREA DW\Carga dProduct\dProduct"
-          TopLeft="276,140" />
-        <EdgeLayout
-          Id="Package\AREA DW\Carga dProduct.Paths[Salida de origen de ADO NET]"
-          TopLeft="338.75,71">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,69"
-              Start="0,0"
-              End="0,61.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,61.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-      </GraphLayout>
-    </LayoutInfo>
-  </TaskHost>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dProduct\product">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA DW\Carga dProduct\dProduct">
+    design-time-name="Package\Carga fStock\Carga stock">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
