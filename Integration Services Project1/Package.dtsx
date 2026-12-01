@@ -3301,9 +3301,21 @@ FROM dbo.regions;</property>
                       description="Especifica la instrucción SQL utilizada por el componente para extraer datos."
                       expressionType="Notify"
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">WITH VentasConPrecio AS (
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">WITH PrimerPrecio AS (
+    SELECT product_id, price
+    FROM (
+        SELECT
+            product_id,
+            price,
+            ROW_NUMBER() OVER (PARTITION BY product_id ORDER BY [date] ASC) AS rn
+        FROM prices
+    ) p0
+    WHERE rn = 1
+),
+VentasConPrecio AS (
     SELECT
         b.cod_billing,
+        b.sale_date AS sale_datetime,
         CAST(b.sale_date AS DATE) AS sale_date,
         b.cod_customer,
         b.cod_employee,
@@ -3311,9 +3323,11 @@ FROM dbo.regions;</property>
         b.product_quantity,
         b.region,
         b.branch_id,
-        CAST(pr.price AS DECIMAL(12, 2)) AS unit_price,
-        SUM(b.product_quantity * CAST(pr.price AS DECIMAL(12, 2))) OVER (PARTITION BY b.cod_billing) AS total_factura
+        CAST(COALESCE(pr.price, pf.price) AS DECIMAL(12, 2)) AS unit_price,
+        SUM(b.product_quantity * CAST(COALESCE(pr.price, pf.price) AS DECIMAL(12, 2))) OVER (PARTITION BY b.cod_billing) AS total_factura
     FROM billing_complete b
+    LEFT JOIN PrimerPrecio pf
+        ON pf.product_id = TRY_CAST(b.cod_product AS INT)
     OUTER APPLY (
         SELECT TOP 1 p_hist.price
         FROM prices p_hist
@@ -3371,13 +3385,15 @@ VentasConCalculos AS (
     LEFT  JOIN RegionesUnicas r ON LTRIM(RTRIM(c.zipcode)) = r.zipcode
     OUTER APPLY (
         SELECT TOP 1
-            d_sub.id_discount AS id_discount,
-            d_sub.percentage AS percentage
-        FROM TP_BBDD2_2026_DW.dbo.dDiscount d_sub
-        WHERE v.sale_date &gt;= d_sub.date_from
-          AND (v.sale_date &lt; d_sub.date_until OR d_sub.date_until IS NULL)
-          AND v.total_factura &gt;= d_sub.total_billing
-        ORDER BY d_sub.percentage DESC, d_sub.date_from DESC
+            dd.id_discount AS id_discount,
+            ds.PERCENTAGE AS percentage
+        FROM dbo.discounts ds
+        INNER JOIN TP_BBDD2_2026_DW.dbo.dDiscount dd
+            ON dd.cod_discount = ds.DISCOUNT_ID
+        WHERE v.sale_datetime &gt;= ds.DATE_FROM
+          AND (v.sale_datetime &lt;= ds.DATE_UNTIL OR ds.DATE_UNTIL IS NULL)
+          AND v.total_factura &gt;= ds.TOTAL_BILLING
+        ORDER BY ds.PERCENTAGE DESC, ds.DATE_FROM DESC
     ) d
 )
 SELECT
@@ -4654,7 +4670,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
                       name="SqlCommand"
                       UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT
         billing_id AS cod_billing,
-        CAST([date] AS DATE) AS sale_date,
+        [date] AS sale_date,
         CAST(customer_id AS NVARCHAR(255)) AS cod_customer,
         CAST(employee_id AS NVARCHAR(255)) AS cod_employee,
         RIGHT('00' + CAST(product_id AS NVARCHAR(255)), 2) AS cod_product,
@@ -5198,7 +5214,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
                       name="SqlCommand"
                       UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT
         bs.BILLING_ID AS cod_billing,
-        CAST(bs.[DATE] AS DATE) AS sale_date,
+        bs.[DATE] AS sale_date,
         CAST(bs.CUSTOMER_ID AS NVARCHAR(255)) AS cod_customer,
         CAST(bs.EMPLOYEE_ID AS NVARCHAR(255)) AS cod_employee,
         RIGHT('00' + CAST(bd.PRODUCT_ID AS NVARCHAR(255)), 2) AS cod_product,
