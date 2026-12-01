@@ -7,15 +7,27 @@
   DTS:CreatorName="DESKTOP-9SR6VUJ\ACER"
   DTS:DTSID="{EB1DFEE4-077D-4B3B-9C03-4711AD80EFCD}"
   DTS:ExecutableType="Microsoft.Package"
-  DTS:LastModifiedProductVersion="16.0.5685.0"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
   DTS:LocaleID="11274"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="123"
-  DTS:VersionGUID="{D88A7284-8322-4EDA-AF86-C758C8A69C3E}">
+  DTS:VersionBuild="130"
+  DTS:VersionGUID="{0A0DA811-D6B2-4CBD-888A-1DC89709868A}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{0D1F44C7-F1F1-4668-8440-1826285AE5AE}"
+      DTS:ObjectName="(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=TP_BBDD2_2026_STAGING;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-Package-{0D1F44C7-F1F1-4668-8440-1826285AE5AE}(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
     <DTS:ConnectionManager
       DTS:refId="Package.ConnectionManagers[129.213.78.63,1433.TDChistorySales.alumno]"
       DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
@@ -23,12 +35,7 @@
       DTS:ObjectName="129.213.78.63,1433.TDChistorySales.alumno">
       <DTS:ObjectData>
         <DTS:ConnectionManager
-          DTS:ConnectionString="Data Source=129.213.78.63,1433;User ID=alumno;Initial Catalog=TDChistorySales;Persist Security Info=True;TrustServerCertificate=True;Application Name=SSIS-Package-{C5E8783C-D618-403B-99CC-14261ABE890F}129.213.78.63,1433.TDChistorySales.alumno;">
-          <DTS:Password
-            DTS:Name="Password"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACH8h7ZEbZU3P8UEdceJRB7d2FnO+1Q3oZANF4SR0RYVgAAAAAOgAAAAAIAACAAAABXxqpVlpo6UhoFe7T5PLsgO2uDdLa2/5w/cMx+vLFpvSAAAADxd+dskehHZ8f5A0W/eH/w0uH0QUC5HMQP6EeUA9bmckAAAABo2FgTAwdzv13k9Sw5BPs92inLyTSWTsau/enqec7/yef6d9BAp1m2DC+qSRcISWsR1Fp+bBrT+aDJpZdOmGji</DTS:Password>
-        </DTS:ConnectionManager>
+          DTS:ConnectionString="Data Source=129.213.78.63,1433;User ID=alumno;Initial Catalog=TDChistorySales;Persist Security Info=True;TrustServerCertificate=True;Application Name=SSIS-Package-{C5E8783C-D618-403B-99CC-14261ABE890F}129.213.78.63,1433.TDChistorySales.alumno;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -263,12 +270,7 @@
       DTS:ObjectName="SALES.alumno">
       <DTS:ObjectData>
         <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABSXhUyXzF/H3HB4lm8oI01xZqSTVaIwgU9jeQGylHoSAAAAAAOgAAAAAIAACAAAAB7V+xKjA8bV66rrqGopzmB5oIQX4qKUgpciOiKMZHHzCAAAADbO4PCuuPsozyc8OBEfTZd2JvBRr6SNLCyvn6O7B9X3UAAAAB2FXJ1kGmklrPCfYh6J+F1F7NpZe2ecg9EfPQyyPeahUkSxyaEAQpsApW1l6iaqKbFfgND6iUy1mZ/W8ukYxcX</DTS:Password>
-        </DTS:ConnectionManager>
+          DTS:ConnectionString="uid=alumno;Dsn=SALES;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -278,12 +280,7 @@
       DTS:ObjectName="SALES.alumno 1">
       <DTS:ObjectData>
         <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADe9k6KUKgrhRUXkLRKkcG/Ct6BlBerQhG7bQNrUO4eAgAAAAAOgAAAAAIAACAAAADO0CBT24j1ggAWHymCeDT+DaLQ67K8BfmTKos1p8IgeSAAAABQvOhmPRmhyyX0gqiN4ASJtk3olGuzv+4FqELctWGkv0AAAAAja6PqGEvQZCyJqJiCaQPy5xv1J7pmA/Rz38q3NIXgM2WwB+xGfKCKNoaCArNspmT6mlkAD3JpNEf8xSsXJVGa</DTS:Password>
-        </DTS:ConnectionManager>
+          DTS:ConnectionString="uid=alumno;Dsn=SALES;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -293,12 +290,7 @@
       DTS:ObjectName="SALES.alumno 2">
       <DTS:ObjectData>
         <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAptOiAkwwwQ8f3W9Qfu9faDNuAINcRJXdPnXhjWC9ujgAAAAAOgAAAAAIAACAAAAAxZ0S/FIjyv2WoT+JGKED6eZ8dqwg2uCOaZcgoLfgY2CAAAACyPT7lvnqGBEEFjYjgN/Kclw0xp2/iEXA+2Yu/Y8PN2kAAAAADgKySeGgC3DZTacL3NBKWcFU5+78wwMNupgAie88LvmKyRhXa9G0VCyGutHwFKl2AFy06LTYNIwytqTh0oKsx</DTS:Password>
-        </DTS:ConnectionManager>
+          DTS:ConnectionString="uid=alumno;Dsn=SALES;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -308,12 +300,7 @@
       DTS:ObjectName="SALES.alumno 3">
       <DTS:ObjectData>
         <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACbUQ8sWHASPypccVBTNDY40Jojsfv2Uv40580LcNBj3wAAAAAOgAAAAAIAACAAAAC0ec4RYpZty1s5oJaWynbDtPMm27IHn5nXrmgkk1+NbSAAAADDJKgvKRpe5ccJO5t4oXoZ7K7nvaio0/gLHXVNgMaua0AAAACfGfrGBw7e3xH4XLdPii9zKmB1qubK/iph/HRiM2vJqXq8nTJ2s/Qhd6xgjQn5BNwq8GeGAAzO3asiRAxAM2Ku</DTS:Password>
-        </DTS:ConnectionManager>
+          DTS:ConnectionString="uid=alumno;Dsn=SALES;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>
@@ -338,7 +325,7 @@
           DTS:LocaleID="-1"
           DTS:ObjectName="Carga dAgeRange"
           DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
-          DTS:ThreadHint="1">
+          DTS:ThreadHint="0">
           <DTS:Variables />
           <DTS:ObjectData>
             <SQLTask:SqlTaskData
@@ -1697,7 +1684,7 @@ FROM customer_W;</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -2325,7 +2312,7 @@ WHERE cod_employee IS NOT NULL;</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -2836,7 +2823,7 @@ FROM product p</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -3148,7 +3135,7 @@ FROM product p</property>
           DTS:LocaleID="-1"
           DTS:ObjectName="Carga dTime"
           DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
-          DTS:ThreadHint="0">
+          DTS:ThreadHint="1">
           <DTS:Variables />
           <DTS:ObjectData>
             <SQLTask:SqlTaskData
@@ -3827,7 +3814,7 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -4169,7 +4156,7 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -5322,7 +5309,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -5578,7 +5565,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -5612,8 +5599,8 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\billing.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -6311,7 +6298,7 @@ FROM            billing</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -6444,7 +6431,7 @@ FROM            billing</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -6478,8 +6465,8 @@ FROM            billing</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\billing_sales.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -6609,7 +6596,7 @@ FROM            billing</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -6643,8 +6630,8 @@ FROM            billing</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\customer_R.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -7048,7 +7035,7 @@ FROM            billing</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -7082,8 +7069,8 @@ FROM            billing</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\customer_W.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -7129,12 +7116,6 @@ FROM            billing</property>
                           cachedName="ZIPCODE"
                           externalMetadataColumnId="Package\AREA STAGING\Staging\customer_W.Inputs[OLE DB Destination Input].ExternalColumns[ZIPCODE]"
                           lineageId="Package\AREA STAGING\Staging\customer_W-xml.Outputs[cliente].Columns[ZIPCODE]" />
-                        <inputColumn
-                          refId="Package\AREA STAGING\Staging\customer_W.Inputs[OLE DB Destination Input].Columns[CUSTOMER_ID]"
-                          cachedDataType="ui2"
-                          cachedName="CUSTOMER_ID"
-                          externalMetadataColumnId="Package\AREA STAGING\Staging\customer_W.Inputs[OLE DB Destination Input].ExternalColumns[COD_CUSTOMER]"
-                          lineageId="Package\AREA STAGING\Staging\customer_W-xml.Outputs[cliente].Columns[CUSTOMER_ID]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
@@ -7163,10 +7144,9 @@ FROM            billing</property>
                           dataType="i8"
                           name="ZIPCODE" />
                         <externalMetadataColumn
-                          refId="Package\AREA STAGING\Staging\customer_W.Inputs[OLE DB Destination Input].ExternalColumns[COD_CUSTOMER]"
-                          dataType="wstr"
-                          length="255"
-                          name="COD_CUSTOMER" />
+                          refId="Package\AREA STAGING\Staging\customer_W.Inputs[OLE DB Destination Input].ExternalColumns[CUSTOMER_ID]"
+                          dataType="i4"
+                          name="CUSTOMER_ID" />
                       </externalMetadataColumns>
                     </input>
                   </inputs>
@@ -7488,7 +7468,7 @@ FROM            billing</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -7810,7 +7790,7 @@ FROM            discounts</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -7844,8 +7824,8 @@ FROM            discounts</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\employee.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -7995,7 +7975,7 @@ FROM            discounts</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.String"
                       description="The variable that contains the SQL command to be executed."
@@ -8219,7 +8199,7 @@ FROM            discounts</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -8253,8 +8233,8 @@ FROM            discounts</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\holiday.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -8344,7 +8324,7 @@ FROM            discounts</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.String"
                       description="The variable that contains the SQL command to be executed."
@@ -8463,7 +8443,7 @@ FROM            discounts</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -8729,7 +8709,7 @@ FROM            prices</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -8763,8 +8743,8 @@ FROM            prices</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\product.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -9023,7 +9003,7 @@ FROM            prices</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -9057,8 +9037,8 @@ FROM            prices</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\regions.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -9069,40 +9049,6 @@ FROM            prices</property>
                       errorRowDisposition="FailComponent"
                       hasSideEffects="true"
                       name="OLE DB Destination Input">
-                      <inputColumns>
-                        <inputColumn
-                          refId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].Columns[region]"
-                          cachedCodepage="1252"
-                          cachedDataType="str"
-                          cachedLength="50"
-                          cachedName="region"
-                          externalMetadataColumnId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].ExternalColumns[region]"
-                          lineageId="Package\AREA STAGING\Staging\regions-txt.Outputs[Flat File Source Output].Columns[region]" />
-                        <inputColumn
-                          refId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].Columns[state]"
-                          cachedCodepage="1252"
-                          cachedDataType="str"
-                          cachedLength="50"
-                          cachedName="state"
-                          externalMetadataColumnId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].ExternalColumns[state]"
-                          lineageId="Package\AREA STAGING\Staging\regions-txt.Outputs[Flat File Source Output].Columns[state]" />
-                        <inputColumn
-                          refId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].Columns[city]"
-                          cachedCodepage="1252"
-                          cachedDataType="str"
-                          cachedLength="50"
-                          cachedName="city"
-                          externalMetadataColumnId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].ExternalColumns[city]"
-                          lineageId="Package\AREA STAGING\Staging\regions-txt.Outputs[Flat File Source Output].Columns[city]" />
-                        <inputColumn
-                          refId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].Columns[zipcode]"
-                          cachedCodepage="1252"
-                          cachedDataType="str"
-                          cachedLength="50"
-                          cachedName="zipcode"
-                          externalMetadataColumnId="Package\AREA STAGING\Staging\regions.Inputs[OLE DB Destination Input].ExternalColumns[zipcode]"
-                          lineageId="Package\AREA STAGING\Staging\regions-txt.Outputs[Flat File Source Output].Columns[zipcode]" />
-                      </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
                         <externalMetadataColumn
@@ -9359,7 +9305,7 @@ FROM            prices</property>
                       dataType="System.String"
                       description="The SQL command to be executed."
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor, Microsoft.DataTransformationServices.Controls, Version=17.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91"></property>
                     <property
                       dataType="System.Int32"
                       description="Specifies the column code page to use when code page information is unavailable from the data source."
@@ -9393,8 +9339,8 @@ FROM            prices</property>
                   <connections>
                     <connection
                       refId="Package\AREA STAGING\Staging\stock.Connections[OleDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
-                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING]"
+                      connectionManagerID="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
+                      connectionManagerRefId="Package.ConnectionManagers[(localdb)\MSSQLLocalDB.TP_BBDD2_2026_STAGING]"
                       description="The OLE DB runtime connection used to access the database."
                       name="OleDbConnection" />
                   </connections>
@@ -9707,8 +9653,8 @@ FROM            prices</property>
           <DTS:Variables />
           <DTS:ObjectData>
             <SQLTask:SqlTaskData
-              SQLTask:Connection="{8C77EE39-6EC3-4816-BAC3-32554B40129A}"
-              SQLTask:SqlStatementSource="-- =============================================&#xA;-- BILLING&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'billing' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[billing](&#xA;        [id] [int] NULL,&#xA;        [billing_id] [int] NULL,&#xA;        [date] [datetime] NULL,&#xA;        [customer_id] [int] NULL,&#xA;        [employee_id] [int] NULL,&#xA;        [product_id] [int] NULL,&#xA;        [quantity] [int] NULL,&#xA;        [region] [nvarchar](45) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[billing];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- BILLING_COMPLETE&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'billing_complete' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[billing_complete](&#xA;        [cod_billing] [int] NULL,&#xA;        [sale_date] [datetime] NULL,&#xA;        [cod_customer] [nvarchar](255) NULL,&#xA;        [cod_employee] [nvarchar](255) NULL,&#xA;        [cod_product] [nvarchar](255) NULL,&#xA;        [product_quantity] [int] NULL,&#xA;        [region] [nvarchar](255) NULL,&#xA;        [branch_id] [int] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[billing_complete];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- BILLING_DETAIL&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'billing_detail' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[billing_detail](&#xA;        [BILLING_ID] [int] NULL,&#xA;        [PRODUCT_ID] [smallint] NULL,&#xA;        [QUANTITY] [smallint] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[billing_detail];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- BILLING_SALES&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'billing_sales' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[billing_sales](&#xA;        [BILLING_ID] [int] NULL,&#xA;        [REGION] [nvarchar](90) NULL,&#xA;        [BRANCH_ID] [int] NULL,&#xA;        [DATE] [datetime] NULL,&#xA;        [CUSTOMER_ID] [smallint] NULL,&#xA;        [EMPLOYEE_ID] [smallint] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[billing_sales];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- CUSTUMER_R&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'customer_R' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[customer_R](&#xA;        [cod_customer] [int] NULL,&#xA;        [full_name] [nvarchar](255) NULL,&#xA;        [birth_date] [nvarchar](255) NULL,&#xA;        [city] [nvarchar](255) NULL,&#xA;        [state] [nvarchar](255) NULL,&#xA;        [zipcode] [bigint] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[customer_R];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- CUSTOMER_W&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'customer_W' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[customer_W](&#xA;        [COD_CUSTOMER] [nvarchar](255) NULL,&#xA;        [FULL_NAME] [nvarchar](255) NULL,&#xA;        [BIRTH_DATE] [nvarchar](255) NULL,&#xA;        [CITY] [nvarchar](255) NULL,&#xA;        [STATE] [nvarchar](255) NULL,&#xA;        [ZIPCODE] [bigint] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[customer_W];&#xA;END;&#xA;&#xA;-- =============================================&#xA;-- dDISCOUNTS&#xA;-- =============================================&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'discounts' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[discounts](&#xA;        [DISCOUNT_ID] [int] NULL,&#xA;        [DATE_FROM] [datetime] NULL,&#xA;        [DATE_UNTIL] [datetime] NULL,&#xA;        [TOTAL_BILLING] [float] NULL,&#xA;        [PERCENTAGE] [smallint] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[discounts];&#xA;END;&#xA;&#xA;-- employee&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'employee' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[employee](&#xA;        [cod_employee] [float] NULL,&#xA;        [full_name] [nvarchar](255) NULL,&#xA;        [category] [nvarchar](255) NULL,&#xA;        [employment_date] [nvarchar](255) NULL,&#xA;        [birth_date] [nvarchar](255) NULL,&#xA;        [education_level] [nvarchar](255) NULL,&#xA;        [gender] [nvarchar](255) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[employee];&#xA;END;&#xA;&#xA;-- holiday&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'holiday' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[holiday](&#xA;        [date] [datetime] NULL,&#xA;        [holiday] [nvarchar](255) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[holiday];&#xA;END;&#xA;&#xA;-- prices&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'prices' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[prices](&#xA;        [PRODUCT_ID] [int] NULL,&#xA;        [DATE] [datetime] NULL,&#xA;        [PRICE] [float] NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[prices];&#xA;END;&#xA;&#xA;-- product&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'product' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[product](&#xA;        [cod_product] [varchar](50) NULL,&#xA;        [product_type] [varchar](50) NULL,&#xA;        [product_size] [varchar](50) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[product];&#xA;END;&#xA;&#xA;-- regions&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'regions' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[regions](&#xA;        [region] [varchar](50) NULL,&#xA;        [state] [varchar](50) NULL,&#xA;        [city] [varchar](50) NULL,&#xA;        [zipcode] [varchar](50) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[regions];&#xA;END;&#xA;&#xA;-- stock&#xA;IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'stock' AND schema_id = SCHEMA_ID('dbo'))&#xA;BEGIN&#xA;    CREATE TABLE [dbo].[stock](&#xA;        [cod_product] [varchar](50) NULL,&#xA;        [date] [varchar](50) NULL,&#xA;        [variation] [varchar](50) NULL&#xA;    );&#xA;END&#xA;ELSE&#xA;BEGIN&#xA;    TRUNCATE TABLE [dbo].[stock];&#xA;END;&#xA;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+              SQLTask:Connection="{0D1F44C7-F1F1-4668-8440-1826285AE5AE}"
+              SQLTask:SqlStatementSource="IF OBJECT_ID('[dbo].[billing]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[billing];&#xA;IF OBJECT_ID('[dbo].[billing_complete]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[billing_complete];&#xA;IF OBJECT_ID('[dbo].[billing_detail]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[billing_detail];&#xA;IF OBJECT_ID('[dbo].[billing_sales]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[billing_sales];&#xA;IF OBJECT_ID('[dbo].[customer_R]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[customer_R];&#xA;IF OBJECT_ID('[dbo].[customer_W]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[customer_W];&#xA;IF OBJECT_ID('[dbo].[discounts]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[discounts];&#xA;IF OBJECT_ID('[dbo].[employee]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[employee];&#xA;IF OBJECT_ID('[dbo].[holiday]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[holiday];&#xA;IF OBJECT_ID('[dbo].[prices]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[prices];&#xA;IF OBJECT_ID('[dbo].[product]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[product];&#xA;IF OBJECT_ID('[dbo].[regions]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[regions];&#xA;IF OBJECT_ID('[dbo].[stock]', 'U') IS NOT NULL TRUNCATE TABLE [dbo].[stock];" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
           </DTS:ObjectData>
         </DTS:Executable>
       </DTS:Executables>
@@ -9994,78 +9940,11 @@ FROM            prices</property>
           PanelSize="473,442"
           Size="473,484"
           Id="Package\AREA DW"
-          TopLeft="401.5,42" />
+          TopLeft="471.5,42" />
         <NodeLayout
-          Size="116,42"
-          Id="Package\AREA STAGING\Staging"
-          TopLeft="89,98" />
-        <NodeLayout
-          Size="176,42"
-          Id="Package\AREA STAGING\Truncar tablas"
-          TopLeft="64,14" />
-        <EdgeLayout
-          Id="Package\AREA STAGING.PrecedenceConstraints[Restricción]"
-          TopLeft="149.5,56">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,42"
-              Start="0,0"
-              End="0,34.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,34.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <ContainerLayout
-          HeaderHeight="43"
-          IsExpanded="True"
-          PanelSize="291,392"
-          Size="291,436"
-          Id="Package\AREA STAGING"
-          TopLeft="85,40.5" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Restricción]"
-          TopLeft="376,258.5">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="25.5,25.5"
-              Start="0,0"
-              End="18,25.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="8.75,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="8.75,0"
-                    Point2="12.75,0"
-                    Point3="12.75,4" />
-                  <mssgle:LineSegment
-                    End="12.75,21.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="12.75,21.5"
-                    Point2="12.75,25.5"
-                    Point3="16.75,25.5" />
-                  <mssgle:LineSegment
-                    End="18,25.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="145,42"
+          Id="Package\AREA DW HECHOS\Carga fBilling"
+          TopLeft="108,174" />
         <NodeLayout
           Size="142,42"
           Id="Package\AREA DW HECHOS\Carga fStock"
@@ -10074,10 +9953,6 @@ FROM            prices</property>
           Size="272,42"
           Id="Package\AREA DW HECHOS\Carga tabla intermedia billing_complete"
           TopLeft="51.5,80.5" />
-        <NodeLayout
-          Size="145,42"
-          Id="Package\AREA DW HECHOS\Carga fBilling"
-          TopLeft="108,174" />
         <EdgeLayout
           Id="Package\AREA DW HECHOS.PrecedenceConstraints[Restricción]"
           TopLeft="178,47.5">
@@ -10140,10 +10015,93 @@ FROM            prices</property>
           PanelSize="417,271"
           Size="417,314"
           Id="Package\AREA DW HECHOS"
-          TopLeft="932.5,42.5" />
+          TopLeft="1002.5,42.5" />
+        <NodeLayout
+          Size="116,42"
+          Id="Package\AREA STAGING\Staging"
+          TopLeft="89,98" />
+        <NodeLayout
+          Size="149,42"
+          Id="Package\AREA STAGING\Truncar tablas"
+          TopLeft="64,14" />
+        <EdgeLayout
+          Id="Package\AREA STAGING.PrecedenceConstraints[Restricción]"
+          TopLeft="138.5,56">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="8.5,42"
+              Start="0,0"
+              End="8.5,34.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17"
+                    Point2="0,21"
+                    Point3="4,21" />
+                  <mssgle:LineSegment
+                    End="4.5,21" />
+                  <mssgle:CubicBezierSegment
+                    Point1="4.5,21"
+                    Point2="8.5,21"
+                    Point3="8.5,25" />
+                  <mssgle:LineSegment
+                    End="8.5,34.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="429,393"
+          Size="429,436"
+          Id="Package\AREA STAGING"
+          TopLeft="0.714285714285722,51.9285714285714" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Restricción]"
+          TopLeft="429.714285714286,269.928571428571">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="41.7857142857143,14.0714285714286"
+              Start="0,0"
+              End="34.2857142857143,14.0714285714286">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="16.8928571428571,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="16.8928571428571,0"
+                    Point2="20.8928571428571,0"
+                    Point3="20.8928571428571,4" />
+                  <mssgle:LineSegment
+                    End="20.8928571428571,10.0714285714286" />
+                  <mssgle:CubicBezierSegment
+                    Point1="20.8928571428571,10.0714285714286"
+                    Point2="20.8928571428571,14.0714285714286"
+                    Point3="24.8928571428571,14.0714285714286" />
+                  <mssgle:LineSegment
+                    End="34.2857142857143,14.0714285714286" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Restricción 1]"
-          TopLeft="874.5,284">
+          TopLeft="944.5,284">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -10626,644 +10584,6 @@ FROM            prices</property>
     </Properties>
   </PipelineComponentMetadata>
   <TaskHost
-    design-time-name="Package\AREA STAGING\Staging">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
-        <NodeLayout
-          Size="167,42"
-          Id="Package\AREA STAGING\Staging\billing-detail-sales"
-          TopLeft="87,316" />
-        <NodeLayout
-          Size="139,42"
-          Id="Package\AREA STAGING\Staging\billing_sales"
-          TopLeft="570,251" />
-        <NodeLayout
-          Size="114,42"
-          Id="Package\AREA STAGING\Staging\holiday"
-          TopLeft="689,93" />
-        <NodeLayout
-          Size="108,42"
-          Id="Package\AREA STAGING\Staging\prices"
-          TopLeft="545,391" />
-        <NodeLayout
-          Size="136,42"
-          Id="Package\AREA STAGING\Staging\products-txt"
-          TopLeft="13,17" />
-        <NodeLayout
-          Size="105,42"
-          Id="Package\AREA STAGING\Staging\stock"
-          TopLeft="191,95" />
-        <NodeLayout
-          Size="138,42"
-          Id="Package\AREA STAGING\Staging\customer_R"
-          TopLeft="47,234" />
-        <NodeLayout
-          Size="141,42"
-          Id="Package\AREA STAGING\Staging\customer_W"
-          TopLeft="224,243" />
-        <NodeLayout
-          Size="126,42"
-          Id="Package\AREA STAGING\Staging\discounts"
-          TopLeft="354,397" />
-        <NodeLayout
-          Size="138,42"
-          Id="Package\AREA STAGING\Staging\prices-sales"
-          TopLeft="554,312" />
-        <NodeLayout
-          Size="137,42"
-          Id="Package\AREA STAGING\Staging\billing-sales"
-          TopLeft="573,162" />
-        <NodeLayout
-          Size="159,42"
-          Id="Package\AREA STAGING\Staging\customer_R-xml"
-          TopLeft="37.5,166.5" />
-        <NodeLayout
-          Size="162,42"
-          Id="Package\AREA STAGING\Staging\customer_W-xml"
-          TopLeft="218,168" />
-        <NodeLayout
-          Size="137,42"
-          Id="Package\AREA STAGING\Staging\holidays-xls"
-          TopLeft="690,13" />
-        <NodeLayout
-          Size="155,42"
-          Id="Package\AREA STAGING\Staging\discounts-sales"
-          TopLeft="328,312" />
-        <NodeLayout
-          Size="156,42"
-          Id="Package\AREA STAGING\Staging\billing-sqlserver"
-          TopLeft="398,163" />
-        <NodeLayout
-          Size="140,42"
-          Id="Package\AREA STAGING\Staging\billing_detail"
-          TopLeft="90,382" />
-        <NodeLayout
-          Size="120,42"
-          Id="Package\AREA STAGING\Staging\stock-txt"
-          TopLeft="181,14" />
-        <NodeLayout
-          Size="144,42"
-          Id="Package\AREA STAGING\Staging\employee-xls"
-          TopLeft="519,16" />
-        <NodeLayout
-          Size="116,42"
-          Id="Package\AREA STAGING\Staging\product"
-          TopLeft="16,96" />
-        <NodeLayout
-          Size="127,42"
-          Id="Package\AREA STAGING\Staging\employee"
-          TopLeft="525,102" />
-        <NodeLayout
-          Size="115,42"
-          Id="Package\AREA STAGING\Staging\regions"
-          TopLeft="332,87" />
-        <NodeLayout
-          Size="107,42"
-          Id="Package\AREA STAGING\Staging\billing"
-          TopLeft="421,253" />
-        <NodeLayout
-          Size="130,42"
-          Id="Package\AREA STAGING\Staging\regions-txt"
-          TopLeft="328,10" />
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output]"
-          TopLeft="77.5,59">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,37"
-              Start="0,0"
-              End="0,29.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,29.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Excel Source Output1]"
-          TopLeft="758.5,55">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-12.5,38"
-              Start="0,0"
-              End="-12.5,30.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,15" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,15"
-                    Point2="0,19"
-                    Point3="-4,19" />
-                  <mssgle:LineSegment
-                    End="-8.5,19" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-8.5,19"
-                    Point2="-12.5,19"
-                    Point3="-12.5,23" />
-                  <mssgle:LineSegment
-                    End="-12.5,30.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Excel Source Output]"
-          TopLeft="589.75,58">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,44"
-              Start="0,0"
-              End="0,36.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,36.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[cliente1]"
-          TopLeft="296.75,210">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,33"
-              Start="0,0"
-              End="0,25.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,25.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[cliente]"
-          TopLeft="116.5,208.5">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,25.5"
-              Start="0,0"
-              End="0,18">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,18" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET4]"
-          TopLeft="623,354">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-24,37"
-              Start="0,0"
-              End="-24,29.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,14.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.5"
-                    Point2="0,18.5"
-                    Point3="-4,18.5" />
-                  <mssgle:LineSegment
-                    End="-20,18.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-20,18.5"
-                    Point2="-24,18.5"
-                    Point3="-24,22.5" />
-                  <mssgle:LineSegment
-                    End="-24,29.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET3]"
-          TopLeft="405.5,354">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="11.5,43"
-              Start="0,0"
-              End="11.5,35.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,17.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,17.5"
-                    Point2="0,21.5"
-                    Point3="4,21.5" />
-                  <mssgle:LineSegment
-                    End="7.5,21.5" />
-                  <mssgle:CubicBezierSegment
-                    Point1="7.5,21.5"
-                    Point2="11.5,21.5"
-                    Point3="11.5,25.5" />
-                  <mssgle:LineSegment
-                    End="11.5,35.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET2]"
-          TopLeft="170.5,358">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-10.5,24"
-              Start="0,0"
-              End="-10.5,16.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,8" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,8"
-                    Point2="0,12"
-                    Point3="-4,12" />
-                  <mssgle:LineSegment
-                    End="-6.5,12" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-6.5,12"
-                    Point2="-10.5,12"
-                    Point3="-10.5,16" />
-                  <mssgle:LineSegment
-                    End="-10.5,16.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET1]"
-          TopLeft="640.5,204">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,47"
-              Start="0,0"
-              End="0,39.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,39.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET]"
-          TopLeft="475.25,205">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,48"
-              Start="0,0"
-              End="0,40.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,40.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output2]"
-          TopLeft="391.25,52">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,35"
-              Start="0,0"
-              End="0,27.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,27.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output1]"
-          TopLeft="242.25,56">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,39"
-              Start="0,0"
-              End="0,31.5">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,31.5" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-      </GraphLayout>
-    </LayoutInfo>
-  </TaskHost>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing-detail-sales">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing_sales">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\holiday">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\prices">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\stock">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\customer_R">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\customer_W">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\discounts">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\prices-sales">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing-sales">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\holidays-xls">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\discounts-sales">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing-sqlserver">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing_detail">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\employee-xls">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\product">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\employee">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\regions">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\AREA STAGING\Staging\billing">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <TaskHost
     design-time-name="Package\AREA DW HECHOS\Carga fBilling">
     <LayoutInfo>
       <GraphLayout
@@ -11541,6 +10861,644 @@ FROM            prices</property>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
     design-time-name="Package\AREA DW HECHOS\Carga tabla intermedia billing_complete\carga billing_complete">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\AREA STAGING\Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="64" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="167,42"
+          Id="Package\AREA STAGING\Staging\billing-detail-sales"
+          TopLeft="87,316" />
+        <NodeLayout
+          Size="139,42"
+          Id="Package\AREA STAGING\Staging\billing_sales"
+          TopLeft="570,250" />
+        <NodeLayout
+          Size="114,42"
+          Id="Package\AREA STAGING\Staging\holiday"
+          TopLeft="689,92" />
+        <NodeLayout
+          Size="108,42"
+          Id="Package\AREA STAGING\Staging\prices"
+          TopLeft="545,391" />
+        <NodeLayout
+          Size="136,42"
+          Id="Package\AREA STAGING\Staging\products-txt"
+          TopLeft="13,17" />
+        <NodeLayout
+          Size="105,42"
+          Id="Package\AREA STAGING\Staging\stock"
+          TopLeft="191,95" />
+        <NodeLayout
+          Size="138,42"
+          Id="Package\AREA STAGING\Staging\customer_R"
+          TopLeft="47,234" />
+        <NodeLayout
+          Size="141,42"
+          Id="Package\AREA STAGING\Staging\customer_W"
+          TopLeft="224,243" />
+        <NodeLayout
+          Size="126,42"
+          Id="Package\AREA STAGING\Staging\discounts"
+          TopLeft="354,397" />
+        <NodeLayout
+          Size="138,42"
+          Id="Package\AREA STAGING\Staging\prices-sales"
+          TopLeft="554,312" />
+        <NodeLayout
+          Size="137,42"
+          Id="Package\AREA STAGING\Staging\billing-sales"
+          TopLeft="573,162" />
+        <NodeLayout
+          Size="159,42"
+          Id="Package\AREA STAGING\Staging\customer_R-xml"
+          TopLeft="37.5,166.5" />
+        <NodeLayout
+          Size="162,42"
+          Id="Package\AREA STAGING\Staging\customer_W-xml"
+          TopLeft="218,168" />
+        <NodeLayout
+          Size="137,42"
+          Id="Package\AREA STAGING\Staging\holidays-xls"
+          TopLeft="690,13" />
+        <NodeLayout
+          Size="155,42"
+          Id="Package\AREA STAGING\Staging\discounts-sales"
+          TopLeft="328,312" />
+        <NodeLayout
+          Size="156,42"
+          Id="Package\AREA STAGING\Staging\billing-sqlserver"
+          TopLeft="398,163" />
+        <NodeLayout
+          Size="140,42"
+          Id="Package\AREA STAGING\Staging\billing_detail"
+          TopLeft="90,382" />
+        <NodeLayout
+          Size="120,42"
+          Id="Package\AREA STAGING\Staging\stock-txt"
+          TopLeft="181,14" />
+        <NodeLayout
+          Size="144,42"
+          Id="Package\AREA STAGING\Staging\employee-xls"
+          TopLeft="519,16" />
+        <NodeLayout
+          Size="116,42"
+          Id="Package\AREA STAGING\Staging\product"
+          TopLeft="16,96" />
+        <NodeLayout
+          Size="127,42"
+          Id="Package\AREA STAGING\Staging\employee"
+          TopLeft="525,102" />
+        <NodeLayout
+          Size="115,42"
+          Id="Package\AREA STAGING\Staging\regions"
+          TopLeft="332,87" />
+        <NodeLayout
+          Size="107,42"
+          Id="Package\AREA STAGING\Staging\billing"
+          TopLeft="419,252" />
+        <NodeLayout
+          Size="130,42"
+          Id="Package\AREA STAGING\Staging\regions-txt"
+          TopLeft="328,10" />
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output]"
+          TopLeft="77.5,59">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37"
+              Start="0,0"
+              End="0,29.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Excel Source Output1]"
+          TopLeft="758.5,55">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-12.5,37"
+              Start="0,0"
+              End="-12.5,29.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.5"
+                    Point2="0,18.5"
+                    Point3="-4,18.5" />
+                  <mssgle:LineSegment
+                    End="-8.5,18.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-8.5,18.5"
+                    Point2="-12.5,18.5"
+                    Point3="-12.5,22.5" />
+                  <mssgle:LineSegment
+                    End="-12.5,29.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Excel Source Output]"
+          TopLeft="589.75,58">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,44"
+              Start="0,0"
+              End="0,36.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[cliente1]"
+          TopLeft="296.75,210">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,33"
+              Start="0,0"
+              End="0,25.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[cliente]"
+          TopLeft="116.5,208.5">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,25.5"
+              Start="0,0"
+              End="0,18">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET4]"
+          TopLeft="623,354">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-24,37"
+              Start="0,0"
+              End="-24,29.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.5"
+                    Point2="0,18.5"
+                    Point3="-4,18.5" />
+                  <mssgle:LineSegment
+                    End="-20,18.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-20,18.5"
+                    Point2="-24,18.5"
+                    Point3="-24,22.5" />
+                  <mssgle:LineSegment
+                    End="-24,29.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET3]"
+          TopLeft="405.5,354">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="11.5,43"
+              Start="0,0"
+              End="11.5,35.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17.5"
+                    Point2="0,21.5"
+                    Point3="4,21.5" />
+                  <mssgle:LineSegment
+                    End="7.5,21.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="7.5,21.5"
+                    Point2="11.5,21.5"
+                    Point3="11.5,25.5" />
+                  <mssgle:LineSegment
+                    End="11.5,35.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET2]"
+          TopLeft="170.5,358">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.5,24"
+              Start="0,0"
+              End="-10.5,16.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,8" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,8"
+                    Point2="0,12"
+                    Point3="-4,12" />
+                  <mssgle:LineSegment
+                    End="-6.5,12" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.5,12"
+                    Point2="-10.5,12"
+                    Point3="-10.5,16" />
+                  <mssgle:LineSegment
+                    End="-10.5,16.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET1]"
+          TopLeft="640.5,204">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,46"
+              Start="0,0"
+              End="0,38.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Salida de origen de ADO NET]"
+          TopLeft="474.25,205">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,47"
+              Start="0,0"
+              End="0,39.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,39.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output2]"
+          TopLeft="391.25,52">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,35"
+              Start="0,0"
+              End="0,27.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\AREA STAGING\Staging.Paths[Flat File Source Output1]"
+          TopLeft="242.25,56">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,39"
+              Start="0,0"
+              End="0,31.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing-detail-sales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing_sales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\holiday">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\prices">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\stock">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\customer_R">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\customer_W">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\discounts">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\prices-sales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing-sales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\holidays-xls">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\discounts-sales">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing-sqlserver">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing_detail">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\employee-xls">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\product">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\employee">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\regions">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\AREA STAGING\Staging\billing">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
