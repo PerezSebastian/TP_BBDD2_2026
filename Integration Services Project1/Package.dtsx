@@ -2997,7 +2997,12 @@ FROM product p</property>
                       description="Especifica la instrucción SQL utilizada por el componente para extraer datos."
                       expressionType="Notify"
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT
+    CAST(LTRIM(RTRIM(region)) AS NVARCHAR(50)) AS region,
+    CAST(LTRIM(RTRIM([state])) AS NVARCHAR(50)) AS estado,
+    CAST(CASE WHEN UPPER(LTRIM(RTRIM(city))) = 'ORD' THEN 'Chicago' ELSE LTRIM(RTRIM(city)) END AS NVARCHAR(50)) AS ciudad,
+    CAST(RIGHT('00000' + LTRIM(RTRIM(zipcode)), 5) AS NVARCHAR(50)) AS codigo_postal
+FROM dbo.regions;</property>
                     <property
                       dataType="System.Int32"
                       description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
@@ -3011,12 +3016,12 @@ FROM product p</property>
                       description="Nombre de la tabla de la base de datos de origen."
                       expressionType="Notify"
                       name="TableOrViewName"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">"dbo"."Regiones"</property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
                     <property
                       dataType="System.Int32"
                       description="Especificar el modo de recuperar información de columnas externas"
                       name="AccessMode"
-                      typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">0</property>
+                      typeConverter="Microsoft.SqlServer.Dts.Pipeline.DataReaderSourceAdapter+EnumToStringConverter">2</property>
                     <property
                       dataType="System.String"
                       name="UserComponentTypeName">Microsoft.DataReaderSourceAdapter</property>
@@ -3024,8 +3029,8 @@ FROM product p</property>
                   <connections>
                     <connection
                       refId="Package\AREA DW\Carga dRegion\region.Connections[IDbConnection]"
-                      connectionManagerID="Package.ConnectionManagers[DESKTOP-9SR6VUJ.TP_Staging]"
-                      connectionManagerRefId="Package.ConnectionManagers[DESKTOP-9SR6VUJ.TP_Staging]"
+                      connectionManagerID="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING1]"
+                      connectionManagerRefId="Package.ConnectionManagers[localhost.TP_BBDD2_2026_STAGING1]"
                       description="Administrador de conexiones administrado"
                       name="IDbConnection" />
                   </connections>
