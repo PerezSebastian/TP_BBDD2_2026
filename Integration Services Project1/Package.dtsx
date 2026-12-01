@@ -343,7 +343,7 @@
           <DTS:ObjectData>
             <SQLTask:SqlTaskData
               SQLTask:Connection="{CC9480DA-72DC-4F61-9049-97D3C30CFDCB}"
-              SQLTask:SqlStatementSource="IF NOT EXISTS (SELECT 1 FROM dbo.dAgeRange)&#xA;BEGIN&#xA;    INSERT INTO dbo.dAgeRange (id_age_range, min_age, max_age, description)&#xA;    VALUES &#xA;        (1,  0,  12, 'Child'),&#xA;        (2, 13,  19, 'Teenager'),&#xA;        (3, 20,  39, 'Young Adult'),&#xA;        (4, 40,  50, 'Adult'),&#xA;        (5, 51,  65, 'Older Adult'),&#xA;        (6, 66,  66, 'Manager'),&#xA;        (7, 67, 150, 'Senior');&#xA;END;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+              SQLTask:SqlStatementSource="IF NOT EXISTS (SELECT 1 FROM dbo.dAgeRange)&#xA;BEGIN&#xA;    INSERT INTO dbo.dAgeRange (id_age_range, min_age, max_age, description)&#xA;    VALUES &#xA;        (0, -1,  -1, 'Unknown'),&#xA;        (1,  0,  12, 'Child'),&#xA;        (2, 13,  19, 'Teenager'),&#xA;        (3, 20,  39, 'Young Adult'),&#xA;        (4, 40,  50, 'Adult'),&#xA;        (5, 51,  65, 'Older Adult'),&#xA;        (6, 66,  66, 'Manager'),&#xA;        (7, 67, 150, 'Senior');&#xA;END;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
           </DTS:ObjectData>
         </DTS:Executable>
         <DTS:Executable
@@ -573,10 +573,10 @@
     LTRIM(RTRIM(cod_customer)) AS cod_customer,
     LTRIM(RTRIM(SUBSTRING(full_name, 1, CHARINDEX(',', full_name) - 1))) AS last_name,
     LTRIM(RTRIM(SUBSTRING( full_name, CHARINDEX(',',  full_name) + 1, LEN(full_name)))) AS name,
-    CONVERT(DATE, REPLACE(birth_date, '*', ''), 101) AS birth_date,
+    TRY_CONVERT(DATE, REPLACE(LTRIM(RTRIM(birth_date)), '*', ''), 101) AS birth_date,
     RIGHT('00000' + LTRIM(RTRIM(zipcode)), 5) AS zipcode,
-    city,
-    state    
+    LTRIM(RTRIM(city)) AS city,
+    LTRIM(RTRIM(state)) AS state
 FROM customer_r;</property>
                     <property
                       dataType="System.Int32"
@@ -877,10 +877,7 @@ FROM customer_r;</property>
     LTRIM(RTRIM(cod_customer)) AS cod_customer,
     LTRIM(RTRIM(SUBSTRING(full_name, 1, CHARINDEX(',', full_name) - 1))) AS last_name,
     LTRIM(RTRIM(SUBSTRING(full_name, CHARINDEX(',', full_name) + 1, LEN(full_name)))) AS name,
- ISNULL(
-        TRY_CONVERT(DATE, REPLACE(LTRIM(RTRIM(BIRTH_DATE)), 'j', ''), 101),
-        CAST('1900-01-01' AS DATE)
-    ) AS birth_date,
+    TRY_CONVERT(DATE, REPLACE(LTRIM(RTRIM(BIRTH_DATE)), 'j', ''), 101) AS birth_date,
     RIGHT('00000' + LTRIM(RTRIM(zipcode)), 5) AS zipcode,
     LTRIM(RTRIM(CITY)) AS city,
     LTRIM(RTRIM(STATE)) AS state
@@ -1535,7 +1532,20 @@ FROM customer_W;</property>
                       description="Especifica la instrucción SQL utilizada por el componente para extraer datos."
                       expressionType="Notify"
                       name="SqlCommand"
-                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT * FROM discounts</property>
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT
+    CAST(0 AS INT) AS DISCOUNT_ID,
+    CAST('1900-01-01' AS DATETIME) AS DATE_FROM,
+    CAST(NULL AS DATETIME) AS DATE_UNTIL,
+    CAST(0.0 AS FLOAT) AS TOTAL_BILLING,
+    CAST(0 AS SMALLINT) AS PERCENTAGE
+UNION ALL
+SELECT
+    DISCOUNT_ID,
+    DATE_FROM,
+    DATE_UNTIL,
+    TOTAL_BILLING,
+    PERCENTAGE
+FROM discounts</property>
                     <property
                       dataType="System.Int32"
                       description="Número de segundos antes de que se agote el tiempo de espera de un comando. Un valor de 0 indica un tiempo de espera infinito."
@@ -3401,11 +3411,11 @@ SELECT
     vc.id_employee,
     vc.id_time,
     vc.id_product,
-    vc.id_discount,
+    COALESCE(vc.id_discount, nd.id_discount) AS id_discount,
     vc.id_region,
     cur.id_currency,
-    ar_c.id_age_range AS id_customer_age_range,
-    ar_e.id_age_range AS id_employee_age_range,
+    COALESCE(ar_c.id_age_range, 0) AS id_customer_age_range,
+    COALESCE(ar_e.id_age_range, 0) AS id_employee_age_range,
     vc.branch_id,
     vc.cod_billing,
     vc.total_litros_perproduct,
@@ -3421,6 +3431,8 @@ SELECT
 FROM VentasConCalculos vc
 INNER JOIN TP_BBDD2_2026_DW.dbo.dCurrency cur
     ON cur.cod_currency = 'USD'
+LEFT JOIN TP_BBDD2_2026_DW.dbo.dDiscount nd
+    ON nd.cod_discount = 0
 LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_c
     ON vc.customer_age BETWEEN ar_c.min_age AND ar_c.max_age
 LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
