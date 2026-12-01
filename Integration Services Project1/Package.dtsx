@@ -4431,23 +4431,13 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
                       name="SqlCommand"
                       UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">WITH StockDiario AS (
     SELECT
-        LTRIM(RTRIM(cod_product)) AS cod_product,
-        CAST(
-            TRY_PARSE(
-                REPLACE(REPLACE(LTRIM(RTRIM([date])), 'a.m.', 'AM'), 'p.m.', 'PM')
-                AS DATETIME USING 'en-US'
-            ) AS DATE
-        ) AS [date],
+        RIGHT('00' + LTRIM(RTRIM(cod_product)), 2) AS cod_product,
+        TRY_CONVERT(DATE, LEFT(LTRIM(RTRIM([date])), 10), 101) AS [date],
         SUM(CAST(LTRIM(RTRIM(variation)) AS INT)) AS daily_variation
     FROM dbo.stock
     GROUP BY
-        LTRIM(RTRIM(cod_product)),
-        CAST(
-            TRY_PARSE(
-                REPLACE(REPLACE(LTRIM(RTRIM([date])), 'a.m.', 'AM'), 'p.m.', 'PM')
-                AS DATETIME USING 'en-US'
-            ) AS DATE
-        )
+        RIGHT('00' + LTRIM(RTRIM(cod_product)), 2),
+        TRY_CONVERT(DATE, LEFT(LTRIM(RTRIM([date])), 10), 101)
 ),
 StockAcumulado AS (
     SELECT
