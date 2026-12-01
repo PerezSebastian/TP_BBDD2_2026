@@ -11,8 +11,8 @@
   DTS:LocaleID="11274"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="145"
-  DTS:VersionGUID="{71537C40-0F42-4A74-A17F-5F0AD085CEB5}">
+  DTS:VersionBuild="147"
+  DTS:VersionGUID="{E990EB4A-6FBB-40AF-8BA8-31B0FC5D8B3E}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -27,7 +27,7 @@
           <DTS:Password
             DTS:Name="Password"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAADz463rQmr8E2dnGvQb1juEt+nzIwNdDPIcBVxDaAE+lwAAAAAOgAAAAAIAACAAAABtqcS44775fpgRc0LfWDsxxH2zAz485ZWhjPzrcMLbwyAAAACW5FZZz8Z2bO6lbRbliMr1VhJHpcvc0Ymjsg6PEBI1F0AAAABGIhaatcxru5q6o/RV5XYxM6TnFSq7P4Y03IHRzzSffe+Wx+C9tcFVCdX8j0z+hxWqo0Wg3OjlqnA7C83+Ej09</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA5hIlE4dRYrcHGDwKe1swIWi1pm6f36UM7Br3svnh/RAAAAAAOgAAAAAIAACAAAAD8uGOaqj1IdgpTCfrXjUHA215aGJS7vVrGtCtwOHPhzCAAAAD/s9y3oYqUOMHngwl44VrmXGm8HUZa66kn/uphMXuuJkAAAABi3mYoNYjD4ecIZurPdzbI3iar2Ypktu4vYXEqXQUHrwWO5mgl17kKk1bY7l3TbZaZsjlZXkDEBymjtX+qW5bz</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -267,7 +267,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAACltj5HqaDFzaZ4RvPP/2KQQFmjRl5r9XO6nts0OSjbUAAAAAAOgAAAAAIAACAAAABLuWwggFS7K2RdcaK4a2GR7zgiMRZCV36FGTVR4++aCyAAAAALiYoJ2qYrOkf/qbVHoEgN3vL6ZvHEoYgOBZfMQ4614EAAAABn6fPX6R5/kYTRkPQltZVlIGMH5lM4dS+DankQW7kyfW7o6bIp5806YgNKpxnKTEQlHCMz/5/EwooODfi4RoXx</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABRYa8FhdgSP17KqSMDl2laf7HG7fdCeSJq2KVB/uPk9wAAAAAOgAAAAAIAACAAAAArYzTNUQZCB8w5vNikQGewmqE+c+87fOR7m6TN1clmEyAAAABLV5Q037mqjfQ79EScLK/Gh+ZZMEBebHWlGmje0TGjYUAAAADN7rB2QNbx6hmGky9JbIhrp+bZMVwrTI2fqdL4k26i+i5F3dsJSAvNu+g7aLdBmiSUYGI7Yz1aRsn5yQmE4h+/</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -282,7 +282,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAbD4+OUABeoy90porNtcgxAux6SoN2DCKc649QS/SojQAAAAAOgAAAAAIAACAAAABOVWs1/8g/s2eUMF0Ktsouu9sLh3HdlcVHdrHbW5MTTyAAAACG/Ie+AEpGuEm31CkUJiPio+0jxGC6uN++QrsDTf9BJ0AAAABdZMnEpdxgFOiNpE4mMyBsNzxlEgAZseBJrdbZznXlU2eZMDqn0FNVl8qohAHQStZ2N6a7Nd4qpF7uxeKRE+IO</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABt/MJuG2RJjJEuY+s5U42gUdNLdAa8oHaXAyadTcpOzwAAAAAOgAAAAAIAACAAAAAJATf7fhkZjkSUo9evBV6iph4vzfy+fWb2gBd25vfP2yAAAAC7+Lrh7OD0shUTYNb3RGFrJKzegUb2GWQE/mD2rksPSUAAAACgEosQbZNBdS4hM/vY97syicgHrY4sxtd/sdBXQ605ktzj8SEZrwb8PvwHR78I0Hvb4VnybZfK3VBS6jMU2O6W</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -297,7 +297,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABFsusWwFQRy5w0jnP0QbjwpNIbOberGlx+2ywRuHFh3gAAAAAOgAAAAAIAACAAAABa+q9qoGhbZR9C5HSWzoyIUwbPnB6DETyWyPG4kST70yAAAAAfe7c1G1bRIDl1wiuguxlQ7Kho/boY0lx3laB/pP2/C0AAAACxhyp1Xz7a0LGDhLzUdY5q9v/eoj1VQ6aAUxWzN+C6UpwIb8F9tHhYZAme9SfDjGeOmsLOV9uKIP7jhInEPAbf</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAABB1roe0own+11mIBDd2AaLlQ8/1hzGIameLujftApJgAAAAAOgAAAAAIAACAAAAAz81RCZF5mPH8bLLFsjkA4xq9/PYzubNAa5A6lzap7JSAAAADldxqcaNDrj3aFAB7nroo4VuBpW+iVUBn6Mj8BLEbm0kAAAAAzmm+9mRT2JSQFXmd2yxncaZyUjJXBXyiVKAkWZCPdJnCHFIz1cFG/ZfGld/UYOOwNhgI7mob90EKgmogpunq8</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -312,7 +312,7 @@
           <DTS:Password
             DTS:Name="pwd"
             Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAyv7406zI/0+TvDJSd3WVwddVbTSOUYz9yyl6gakRPjAAAAAAOgAAAAAIAACAAAABx1WV2MPVO2DkquBWZ0K//VpCgVriCypBRmmGew44NoyAAAABQdhEGBgGXq5tdwkXOHqW25h06Gfgr1HrnvCUbL18UDkAAAACh84XZJgQ7HWIIteHK96FW9usHSmlneZhLMMmlw8lUdS0UAu12SFC49tm+cGnglTw6HcsdiZVCyfcMeKLhkOJL</DTS:Password>
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAA2AcgbzdHdNq/JDIEEVPZXHcsjMMWgmD0vE+TnEc6Y+QAAAAAOgAAAAAIAACAAAACOb5SbzHBoafNXGCz3QPGyMOgOqdJK6K5YCK22SAs3biAAAAAbvFWVIbH+D2kCWZg7eZw/fB7JpkshQx2+VXz/ZruLjEAAAACdSkwsmHhM3U8/o87A8CWdnb1B6py1jcBtYv7AhH9p8hnsGT4G9OXaGursf2JeOp+rlFbjXDJFWtyjnRT2dP7U</DTS:Password>
         </DTS:ConnectionManager>
       </DTS:ObjectData>
     </DTS:ConnectionManager>
@@ -2533,12 +2533,12 @@ WHERE cod_employee IS NOT NULL;</property>
                       expressionType="Notify"
                       name="SqlCommand"
                       UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT 
-    LTRIM(RTRIM(p.cod_product)) AS cod_product,
+    RIGHT('00' + LTRIM(RTRIM(p.cod_product)), 2) AS cod_product,
     LTRIM(RTRIM(p.product_type)) AS product,
     CASE
         WHEN p.product_type LIKE '%root beer%' THEN 'soda'
         WHEN p.product_type LIKE '%birch beer%' THEN 'soda'
-        WHEN p.product_type LIKE '%cola%' THEN 'soda'
+        WHEN p.product_type LIKE '%cola%' THEN 'cola'
         WHEN p.product_type LIKE '%energy drink%' THEN 'energy drink'
         WHEN p.product_type LIKE '%juice%' THEN 'juice'
         WHEN p.product_type LIKE '%soda%' THEN 'soda'
@@ -3361,7 +3361,7 @@ VentasConCalculos AS (
     FROM VentasConPrecio v
     INNER JOIN TP_BBDD2_2026_DW.dbo.dCustomer c ON v.cod_customer = c.cod_customer
     INNER JOIN TP_BBDD2_2026_DW.dbo.dEmployee e ON v.cod_employee = e.cod_employee
-    INNER JOIN TP_BBDD2_2026_DW.dbo.dProduct  p ON LTRIM(RTRIM(v.cod_product)) = LTRIM(RTRIM(p.cod_product))
+    INNER JOIN TP_BBDD2_2026_DW.dbo.dProduct  p ON TRY_CAST(LTRIM(RTRIM(v.cod_product)) AS INT) = TRY_CAST(LTRIM(RTRIM(p.cod_product)) AS INT)
     INNER JOIN TP_BBDD2_2026_DW.dbo.dTime     t ON v.sale_date = t.[date]
     LEFT  JOIN RegionesUnicas r ON LTRIM(RTRIM(c.zipcode)) = r.zipcode
     OUTER APPLY (
@@ -4077,6 +4077,20 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
                           cachedName="id_employee_age_range"
                           externalMetadataColumnId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[id_employee_age_range]"
                           lineageId="Package\AREA DW HECHOS\Carga fBilling\billing_complete.Outputs[Salida de origen de ADO NET].Columns[id_employee_age_range]" />
+                        <inputColumn
+                          refId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].Columns[id_currency]"
+                          cachedDataType="i4"
+                          cachedName="id_currency"
+                          externalMetadataColumnId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[id_currency]"
+                          lineageId="Package\AREA DW HECHOS\Carga fBilling\billing_complete.Outputs[Salida de origen de ADO NET].Columns[id_currency]" />
+                        <inputColumn
+                          refId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].Columns[exchange_rate]"
+                          cachedDataType="numeric"
+                          cachedName="exchange_rate"
+                          cachedPrecision="12"
+                          cachedScale="4"
+                          externalMetadataColumnId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[exchange_rate]"
+                          lineageId="Package\AREA DW HECHOS\Carga fBilling\billing_complete.Outputs[Salida de origen de ADO NET].Columns[exchange_rate]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
@@ -4170,6 +4184,16 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
                           refId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[employee_seniority]"
                           dataType="i4"
                           name="employee_seniority" />
+                        <externalMetadataColumn
+                          refId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[id_currency]"
+                          dataType="i4"
+                          name="id_currency" />
+                        <externalMetadataColumn
+                          refId="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling.Inputs[OLE DB Destination Input].ExternalColumns[exchange_rate]"
+                          dataType="numeric"
+                          name="exchange_rate"
+                          precision="12"
+                          scale="4" />
                       </externalMetadataColumns>
                     </input>
                   </inputs>
@@ -4424,7 +4448,7 @@ SELECT
     s.stock
 FROM StockAcumulado s
 INNER JOIN TP_BBDD2_2026_DW.dbo.dProduct p
-    ON s.cod_product = p.cod_product
+    ON TRY_CAST(LTRIM(RTRIM(s.cod_product)) AS INT) = TRY_CAST(LTRIM(RTRIM(p.cod_product)) AS INT)
 INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
     ON s.[date] = t.[date];</property>
                     <property
@@ -4628,7 +4652,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
         CAST([date] AS DATE) AS sale_date,
         CAST(customer_id AS NVARCHAR(255)) AS cod_customer,
         CAST(employee_id AS NVARCHAR(255)) AS cod_employee,
-        CAST(product_id AS NVARCHAR(255)) AS cod_product,
+        RIGHT('00' + CAST(product_id AS NVARCHAR(255)), 2) AS cod_product,
         CAST(quantity AS INT) AS product_quantity,
         CAST(region AS NVARCHAR(255)) AS region,
         CAST(NULL AS INT) AS branch_id
@@ -5172,7 +5196,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
         CAST(bs.[DATE] AS DATE) AS sale_date,
         CAST(bs.CUSTOMER_ID AS NVARCHAR(255)) AS cod_customer,
         CAST(bs.EMPLOYEE_ID AS NVARCHAR(255)) AS cod_employee,
-        CAST(bd.PRODUCT_ID AS NVARCHAR(255)) AS cod_product,
+        RIGHT('00' + CAST(bd.PRODUCT_ID AS NVARCHAR(255)), 2) AS cod_product,
         CAST(bd.QUANTITY AS INT) AS product_quantity,
         CAST(bs.REGION AS NVARCHAR(255)) AS region,
         bs.BRANCH_ID AS branch_id
@@ -10762,15 +10786,15 @@ FROM            prices</property>
     design-time-name="Package\AREA DW HECHOS\Carga fBilling">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
-        <NodeLayout
-          Size="145,42"
-          Id="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling"
-          TopLeft="178,192" />
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="158,42"
           Id="Package\AREA DW HECHOS\Carga fBilling\billing_complete"
           TopLeft="173,61" />
+        <NodeLayout
+          Size="145,42"
+          Id="Package\AREA DW HECHOS\Carga fBilling\Carga fBilling"
+          TopLeft="178,192" />
         <EdgeLayout
           Id="Package\AREA DW HECHOS\Carga fBilling.Paths[Salida de origen de ADO NET]"
           TopLeft="251.25,103">
@@ -10790,7 +10814,9 @@ FROM            prices</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -10821,7 +10847,7 @@ FROM            prices</property>
     design-time-name="Package\AREA DW HECHOS\Carga fStock">
     <LayoutInfo>
       <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
           Size="138,42"
           Id="Package\AREA DW HECHOS\Carga fStock\Carga stock"
@@ -10861,7 +10887,9 @@ FROM            prices</property>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
