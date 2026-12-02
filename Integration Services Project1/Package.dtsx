@@ -1742,59 +1742,59 @@ FROM discounts</property>
                           refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DATE_FROM]"
                           cachedDataType="dbTimeStamp"
                           cachedName="DATE_FROM"
-                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DATE_FROM]"
+                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_from]"
                           lineageId="Package\AREA DW\Carga dDiscount\discount.Outputs[Salida de origen de ADO NET].Columns[DATE_FROM]" />
                         <inputColumn
                           refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DATE_UNTIL]"
                           cachedDataType="dbTimeStamp"
                           cachedName="DATE_UNTIL"
-                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DATE_UNTIL]"
+                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_until]"
                           lineageId="Package\AREA DW\Carga dDiscount\discount.Outputs[Salida de origen de ADO NET].Columns[DATE_UNTIL]" />
                         <inputColumn
                           refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[TOTAL_BILLING]"
                           cachedDataType="r8"
                           cachedName="TOTAL_BILLING"
-                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TOTAL_BILLING]"
+                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_billing]"
                           lineageId="Package\AREA DW\Carga dDiscount\discount.Outputs[Salida de origen de ADO NET].Columns[TOTAL_BILLING]" />
                         <inputColumn
                           refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[PERCENTAGE]"
                           cachedDataType="i2"
                           cachedName="PERCENTAGE"
-                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PERCENTAGE]"
+                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[percentage]"
                           lineageId="Package\AREA DW\Carga dDiscount\discount.Outputs[Salida de origen de ADO NET].Columns[PERCENTAGE]" />
                         <inputColumn
                           refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[DISCOUNT_ID]"
                           cachedDataType="i4"
                           cachedName="DISCOUNT_ID"
-                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[COD_DISCOUNT]"
+                          externalMetadataColumnId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[cod_discount]"
                           lineageId="Package\AREA DW\Carga dDiscount\discount.Outputs[Salida de origen de ADO NET].Columns[DISCOUNT_ID]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ID_DISCOUNT]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[id_discount]"
                           dataType="i4"
-                          name="ID_DISCOUNT" />
+                          name="id_discount" />
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[COD_DISCOUNT]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[cod_discount]"
                           dataType="i4"
-                          name="COD_DISCOUNT" />
+                          name="cod_discount" />
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DATE_FROM]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_from]"
                           dataType="dbDate"
-                          name="DATE_FROM" />
+                          name="date_from" />
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[DATE_UNTIL]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_until]"
                           dataType="dbDate"
-                          name="DATE_UNTIL" />
+                          name="date_until" />
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TOTAL_BILLING]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_billing]"
                           dataType="r8"
-                          name="TOTAL_BILLING" />
+                          name="total_billing" />
                         <externalMetadataColumn
-                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PERCENTAGE]"
+                          refId="Package\AREA DW\Carga dDiscount\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[percentage]"
                           dataType="i2"
-                          name="PERCENTAGE" />
+                          name="percentage" />
                       </externalMetadataColumns>
                     </input>
                   </inputs>
