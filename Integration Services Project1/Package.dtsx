@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+<?xml version="1.0"?>
 <DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
   DTS:refId="Package"
   DTS:CreationDate="10/28/2026 8:25:50 PM"
@@ -331,6 +331,7 @@
         <DTS:Executable
           DTS:refId="Package\AREA DW\Carga dCustomer"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{CC095D27-52C6-4F6C-B1F8-1122A50EDFBA}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -1472,6 +1473,7 @@ FROM customer_W;</property>
         <DTS:Executable
           DTS:refId="Package\AREA DW\Carga dDiscount"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{1112D25A-647A-4494-81C0-E11AA5A13497}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -1835,6 +1837,7 @@ FROM discounts</property>
         <DTS:Executable
           DTS:refId="Package\AREA DW\Carga dEmployee"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{A7D7A01C-F810-47D2-B977-F97F50170913}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -2281,6 +2284,7 @@ WHERE cod_employee IS NOT NULL;</property>
         <DTS:Executable
           DTS:refId="Package\AREA DW\Carga dProduct"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{91704E9D-0111-4AFC-950C-4AE9E6D3CEC6}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -2792,6 +2796,7 @@ FROM product p</property>
         <DTS:Executable
           DTS:refId="Package\AREA DW\Carga dRegion"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{1942F6BD-76A1-4C6C-8F92-C1E68FB3A9B5}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -3251,6 +3256,7 @@ FROM dbo.regions;</property>
         <DTS:Executable
           DTS:refId="Package\AREA DW HECHOS\Carga fBilling"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{805DB0C7-5F88-4E1E-826C-ECEE72815471}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -4234,6 +4240,7 @@ LEFT JOIN TP_BBDD2_2026_DW.dbo.dAgeRange ar_e
         <DTS:Executable
           DTS:refId="Package\AREA DW HECHOS\Carga fStock"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{48148102-26C6-4D41-B483-37EAFF05CEEB}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -4610,6 +4617,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
         <DTS:Executable
           DTS:refId="Package\AREA STAGING\Carga tabla intermedia billing_complete"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{B42289BF-F295-4532-BFF0-A45784A086D5}"
           DTS:ExecutableType="Microsoft.Pipeline"
@@ -5625,6 +5633,7 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
         <DTS:Executable
           DTS:refId="Package\AREA STAGING\Staging"
           DTS:CreationName="Microsoft.Pipeline"
+          DTS:DelayValidation="True"
           DTS:Description="Data Flow Task"
           DTS:DTSID="{C721E2D0-464D-4673-8F65-ED5490997883}"
           DTS:ExecutableType="Microsoft.Pipeline"
