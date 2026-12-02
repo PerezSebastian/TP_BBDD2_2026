@@ -1,0 +1,15 @@
+# Visual Studio & SSIS build/cache artifacts
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+*.vsidx
+*.ispac
+BuildLog.xml
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+*.tmp
+~$*

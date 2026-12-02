@@ -36,6 +36,8 @@
       DTS:CreationName="FLATFILE"
       DTS:DTSID="{D69F88DF-FD30-4BDF-BEBF-C38A77465A6A}"
       DTS:ObjectName="Administador products-txt">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[User::BasePath] + "\\Area Produccion\\Products.txt"</DTS:PropertyExpression>
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:Format="Delimited"
@@ -82,6 +84,8 @@
       DTS:CreationName="EXCEL"
       DTS:DTSID="{8A02C71A-5847-421D-9532-FF848232EA1D}"
       DTS:ObjectName="Administrador de conexiones con Excel">
+      <DTS:PropertyExpression
+        DTS:Name="ExcelFilePath">@[User::BasePath] + "\\Area Recursos Humanos\\Employee.xls"</DTS:PropertyExpression>
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="0"
@@ -94,6 +98,8 @@
       DTS:CreationName="EXCEL"
       DTS:DTSID="{578C5421-AD83-420B-825D-877D03854D65}"
       DTS:ObjectName="Administrador de conexiones con Excel 1">
+      <DTS:PropertyExpression
+        DTS:Name="ExcelFilePath">@[User::BasePath] + "\\Area Recursos Humanos\\Holidays.xls"</DTS:PropertyExpression>
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="0"
@@ -106,6 +112,8 @@
       DTS:CreationName="FLATFILE"
       DTS:DTSID="{F7B08BBA-FA43-43E2-BB73-CB3A7FBE0FF3}"
       DTS:ObjectName="Administrador de regions-txt">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[User::BasePath] + "\\Area Comercializacion\\Regions.txt"</DTS:PropertyExpression>
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:Format="Delimited"
@@ -161,6 +169,8 @@
       DTS:CreationName="FLATFILE"
       DTS:DTSID="{76312603-9DA4-4A2F-80E6-13769DB1EB18}"
       DTS:ObjectName="Administrador de stock-txt">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[User::BasePath] + "\\Area Produccion\\Stock.txt"</DTS:PropertyExpression>
       <DTS:ObjectData>
         <DTS:ConnectionManager
           DTS:Format="Delimited"
@@ -200,16 +210,6 @@
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[DESKTOP-9SR6VUJ.TP_Staging]"
-      DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
-      DTS:DTSID="{029BF6C0-69F8-4FAD-8B1B-31F6DEC02795}"
-      DTS:ObjectName="DESKTOP-9SR6VUJ.TP_Staging">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectionString="Data Source=DESKTOP-9SR6VUJ;Initial Catalog=TP_Staging;Integrated Security=True;TrustServerCertificate=True;Application Name=SSIS-Package-{029BF6C0-69F8-4FAD-8B1B-31F6DEC02795}DESKTOP-9SR6VUJ.TP_Staging;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
@@ -257,51 +257,6 @@
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[SALES.alumno]"
-      DTS:CreationName="ODBC"
-      DTS:DTSID="{62B98DB6-AB43-4866-ACBD-EF6D57D17874}"
-      DTS:ObjectName="SALES.alumno">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABRYa8FhdgSP17KqSMDl2laf7HG7fdCeSJq2KVB/uPk9wAAAAAOgAAAAAIAACAAAAArYzTNUQZCB8w5vNikQGewmqE+c+87fOR7m6TN1clmEyAAAABLV5Q037mqjfQ79EScLK/Gh+ZZMEBebHWlGmje0TGjYUAAAADN7rB2QNbx6hmGky9JbIhrp+bZMVwrTI2fqdL4k26i+i5F3dsJSAvNu+g7aLdBmiSUYGI7Yz1aRsn5yQmE4h+/</DTS:Password>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[SALES.alumno 1]"
-      DTS:CreationName="ODBC"
-      DTS:DTSID="{2AE211BE-CE36-43A3-ADC0-54B669EFB387}"
-      DTS:ObjectName="SALES.alumno 1">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABt/MJuG2RJjJEuY+s5U42gUdNLdAa8oHaXAyadTcpOzwAAAAAOgAAAAAIAACAAAAAJATf7fhkZjkSUo9evBV6iph4vzfy+fWb2gBd25vfP2yAAAAC7+Lrh7OD0shUTYNb3RGFrJKzegUb2GWQE/mD2rksPSUAAAACgEosQbZNBdS4hM/vY97syicgHrY4sxtd/sdBXQ605ktzj8SEZrwb8PvwHR78I0Hvb4VnybZfK3VBS6jMU2O6W</DTS:Password>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
-      DTS:refId="Package.ConnectionManagers[SALES.alumno 2]"
-      DTS:CreationName="ODBC"
-      DTS:DTSID="{3447E092-7A54-4710-9A11-E679B5016471}"
-      DTS:ObjectName="SALES.alumno 2">
-      <DTS:ObjectData>
-        <DTS:ConnectionManager
-          DTS:ConnectionString="uid=alumno;Dsn=SALES;">
-          <DTS:Password
-            DTS:Name="pwd"
-            Sensitive="1"
-            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAJydOjMjjKki+/XZsSOFJVQAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAABB1roe0own+11mIBDd2AaLlQ8/1hzGIameLujftApJgAAAAAOgAAAAAIAACAAAAAz81RCZF5mPH8bLLFsjkA4xq9/PYzubNAa5A6lzap7JSAAAADldxqcaNDrj3aFAB7nroo4VuBpW+iVUBn6Mj8BLEbm0kAAAAAzmm+9mRT2JSQFXmd2yxncaZyUjJXBXyiVKAkWZCPdJnCHFIz1cFG/ZfGld/UYOOwNhgI7mob90EKgmogpunq8</DTS:Password>
-        </DTS:ConnectionManager>
-      </DTS:ObjectData>
-    </DTS:ConnectionManager>
-    <DTS:ConnectionManager
       DTS:refId="Package.ConnectionManagers[SALES.alumno 3]"
       DTS:CreationName="ADO.NET:System.Data.Odbc.OdbcConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
       DTS:DTSID="{3062DE19-A491-4403-9E09-E442D7F42E70}"
@@ -317,7 +272,17 @@
       </DTS:ObjectData>
     </DTS:ConnectionManager>
   </DTS:ConnectionManagers>
-  <DTS:Variables />
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:DTSID="{B8E1F4C2-9A3D-4E7B-8C12-6F0A4D9E2B11}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="BasePath">
+      <DTS:VariableValue
+        DTS:DataType="8">F:\Facultad\TUIA\Bases de Datos 2\TP Final\2026\TP_BBDD2_2026</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
   <DTS:Executables>
     <DTS:Executable
       DTS:refId="Package\AREA DW"
@@ -5667,6 +5632,14 @@ INNER JOIN TP_BBDD2_2026_DW.dbo.dTime t
           DTS:ObjectName="Staging"
           DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
           <DTS:Variables />
+          <DTS:PropertyExpression
+            DTS:Name="[customer_R-xml].[XMLData]">@[User::BasePath] + "\\Area Comercializacion\\Customer_R.xml"</DTS:PropertyExpression>
+          <DTS:PropertyExpression
+            DTS:Name="[customer_R-xml].[XMLSchemaDefinition]">@[User::BasePath] + "\\Area Comercializacion\\Customer_R.xsd"</DTS:PropertyExpression>
+          <DTS:PropertyExpression
+            DTS:Name="[customer_W-xml].[XMLData]">@[User::BasePath] + "\\Area Comercializacion\\Customer_W.xml"</DTS:PropertyExpression>
+          <DTS:PropertyExpression
+            DTS:Name="[customer_W-xml].[XMLSchemaDefinition]">@[User::BasePath] + "\\Area Comercializacion\\Customer_W.xsd"</DTS:PropertyExpression>
           <DTS:ObjectData>
             <pipeline
               version="1">
